@@ -1,0 +1,1474 @@
+===== 1. KIEM DINH TUNG KHOI =====
+
+--- DES: khoa 133457799BBCDFF1, ban ro 0123456789ABCDEF (sach, Vi du 2.35) ---
+  [DES] Lap lich khoa: khoa = 133457799BBCDFF1
+    C0 = F0CCAAF  D0 = 556678F
+    Vong  1: C = E19955F  D = AACCF1E  K = 1B02EFFC7072
+    Vong  2: C = C332ABF  D = 5599E3D  K = 79AED9DBC9E5
+    Vong  3: C = 0CCAAFF  D = 56678F5  K = 55FC8A42CF99
+    Vong  4: C = 332ABFC  D = 599E3D5  K = 72ADD6DB351D
+    Vong  5: C = CCAAFF0  D = 6678F55  K = 7CEC07EB53A8
+    Vong  6: C = 32ABFC3  D = 99E3D55  K = 63A53E507B2F
+    Vong  7: C = CAAFF0C  D = 678F556  K = EC84B7F618BC
+    Vong  8: C = 2ABFC33  D = 9E3D559  K = F78A3AC13BFB
+    Vong  9: C = 557F866  D = 3C7AAB3  K = E0DBEBEDE781
+    Vong 10: C = 55FE199  D = F1EAACC  K = B1F347BA464F
+    Vong 11: C = 57F8665  D = C7AAB33  K = 215FD3DED386
+    Vong 12: C = 5FE1995  D = 1EAACCF  K = 7571F59467E9
+    Vong 13: C = 7F86655  D = 7AAB33C  K = 97C5D1FABA41
+    Vong 14: C = FE19955  D = EAACCF1  K = 5F43B7F2E73A
+    Vong 15: C = F866557  D = AAB33C7  K = BF918D3D3F0A
+    Vong 16: C = F0CCAAF  D = 556678F  K = CB3D8B0E17F5
+  [DES] Ma hoa khoi: vao = 0123456789abcdef
+    Sau IP = CC00CCFFF0AAF0AA  L0 = CC00CCFF  R0 = F0AAF0AA
+      E(R)^K = 6117BA866527  S = 5C82B597  f = 234AA9BB
+    Vong  1: L = F0AAF0AA  R = EF4A6544
+      E(R)^K = 0C448DEB63EC  S = F8D03AAE  f = 3CAB87A3
+    Vong  2: L = EF4A6544  R = CC017709
+      E(R)^K = B07C88F827CA  S = 2710E16F  f = 4D166EB0
+    Vong  3: L = CC017709  R = A25C0BF4
+      E(R)^K = 22EF2EDE4AB4  S = 21ED9F3A  f = BB23774C
+    Vong  4: L = A25C0BF4  R = 77220045
+      E(R)^K = C60503EB51A2  S = 50C831EB  f = 2813ADC3
+    Vong  5: L = 77220045  R = 8A4FA637
+      E(R)^K = A6E76180BA80  S = 41F34C3D  f = 9E45CD2C
+    Vong  6: L = 8A4FA637  R = E967CD69
+      E(R)^K = 19AFB813B3EF  S = 107540AD  f = 8C051C27
+    Vong  7: L = E967CD69  R = 064ABA10
+      E(R)^K = F7486F9E7B5B  S = 6C187CAE  f = 3C0E86F9
+    Vong  8: L = 064ABA10  R = D5694B90
+      E(R)^K = 8A70B9489B20  S = 110C5777  f = 22367C6A
+    Vong  9: L = D5694B90  R = 247CC67A
+      E(R)^K = A170BEDA85BB  S = DA045275  f = 62BC9C22
+    Vong 10: L = 247CC67A  R = B7D5D7B2
+      E(R)^K = 7BA178342E23  S = 7305D101  f = E104FA02
+    Vong 11: L = B7D5D7B2  R = C5783C78
+      E(R)^K = 15DA058BE418  S = 7B8B2635  f = C268CFEA
+    Vong 12: L = C5783C78  R = 75BD1858
+      E(R)^K = AD782B75B8B1  S = 9AD18B4F  f = DDBB2922
+    Vong 13: L = 75BD1858  R = 18C3155A
+      E(R)^K = 5055B1784DCE  S = 64799AF1  f = B7318E55
+    Vong 14: L = 18C3155A  R = C28C960D
+      E(R)^K = 5FC5D477FF51  S = B2E88D3C  f = 5B81276E
+    Vong 15: L = C28C960D  R = 43423234
+      E(R)^K = EB578F14565D  S = A7832429  f = C8C04F98
+    Vong 16: L = 43423234  R = 0A4CD995
+    R16||L16 (truoc IP^-1) = 0A4CD99543423234
+  [DES] ra = 85e813540f0ab405
+  DES ma hoa = 85E813540F0AB405                  -> KHOP
+  [DES] Giai ma khoi: vao = 85e813540f0ab405
+    Sau IP = 0A4CD99543423234  L0 = 0A4CD995  R0 = 43423234
+      E(R)^K = EB578F14565D  S = A7832429  f = C8C04F98
+    Vong  1: L = 43423234  R = C28C960D
+      E(R)^K = 5FC5D477FF51  S = B2E88D3C  f = 5B81276E
+    Vong  2: L = C28C960D  R = 18C3155A
+      E(R)^K = 5055B1784DCE  S = 64799AF1  f = B7318E55
+    Vong  3: L = 18C3155A  R = 75BD1858
+      E(R)^K = AD782B75B8B1  S = 9AD18B4F  f = DDBB2922
+    Vong  4: L = 75BD1858  R = C5783C78
+      E(R)^K = 15DA058BE418  S = 7B8B2635  f = C268CFEA
+    Vong  5: L = C5783C78  R = B7D5D7B2
+      E(R)^K = 7BA178342E23  S = 7305D101  f = E104FA02
+    Vong  6: L = B7D5D7B2  R = 247CC67A
+      E(R)^K = A170BEDA85BB  S = DA045275  f = 62BC9C22
+    Vong  7: L = 247CC67A  R = D5694B90
+      E(R)^K = 8A70B9489B20  S = 110C5777  f = 22367C6A
+    Vong  8: L = D5694B90  R = 064ABA10
+      E(R)^K = F7486F9E7B5B  S = 6C187CAE  f = 3C0E86F9
+    Vong  9: L = 064ABA10  R = E967CD69
+      E(R)^K = 19AFB813B3EF  S = 107540AD  f = 8C051C27
+    Vong 10: L = E967CD69  R = 8A4FA637
+      E(R)^K = A6E76180BA80  S = 41F34C3D  f = 9E45CD2C
+    Vong 11: L = 8A4FA637  R = 77220045
+      E(R)^K = C60503EB51A2  S = 50C831EB  f = 2813ADC3
+    Vong 12: L = 77220045  R = A25C0BF4
+      E(R)^K = 22EF2EDE4AB4  S = 21ED9F3A  f = BB23774C
+    Vong 13: L = A25C0BF4  R = CC017709
+      E(R)^K = B07C88F827CA  S = 2710E16F  f = 4D166EB0
+    Vong 14: L = CC017709  R = EF4A6544
+      E(R)^K = 0C448DEB63EC  S = F8D03AAE  f = 3CAB87A3
+    Vong 15: L = EF4A6544  R = F0AAF0AA
+      E(R)^K = 6117BA866527  S = 5C82B597  f = 234AA9BB
+    Vong 16: L = F0AAF0AA  R = CC00CCFF
+    R16||L16 (truoc IP^-1) = CC00CCFFF0AAF0AA
+  [DES] ra = 0123456789abcdef
+  DES giai ma = 0123456789ABCDEF                 -> KHOP
+
+--- AES-128: FIPS-197 C.1 (sach, Vi du 2.45) ---
+  [AES] Mo rong khoa: khoa = 000102030405060708090a0b0c0d0e0f
+    k0  = 000102030405060708090a0b0c0d0e0f
+    k1  = d6aa74fdd2af72fadaa678f1d6ab76fe
+    k2  = b692cf0b643dbdf1be9bc5006830b3fe
+    k3  = b6ff744ed2c2c9bf6c590cbf0469bf41
+    k4  = 47f7f7bc95353e03f96c32bcfd058dfd
+    k5  = 3caaa3e8a99f9deb50f3af57adf622aa
+    k6  = 5e390f7df7a69296a7553dc10aa31f6b
+    k7  = 14f9701ae35fe28c440adf4d4ea9c026
+    k8  = 47438735a41c65b9e016baf4aebf7ad2
+    k9  = 549932d1f08557681093ed9cbe2c974e
+    k10 = 13111d7fe3944a17f307a78b4d2b30c5
+  [AES] Ma hoa khoi: vao = 00112233445566778899aabbccddeeff
+      p ^ k0       : 00102030405060708090a0b0c0d0e0f0
+    Vong 1
+      Sau SubBytes : 63cab7040953d051cd60e0e7ba70e18c
+      Sau ShiftRows: 6353e08c0960e104cd70b751bacad0e7
+      Sau MixColumns: 5f72641557f5bc92f7be3b291db9f91a
+      Khoa vong    : d6aa74fdd2af72fadaa678f1d6ab76fe
+      Het vong     : 89d810e8855ace682d1843d8cb128fe4
+    Vong 2
+      Sau SubBytes : a761ca9b97be8b45d8ad1a611fc97369
+      Sau ShiftRows: a7be1a6997ad739bd8c9ca451f618b61
+      Sau MixColumns: ff87968431d86a51645151fa773ad009
+      Khoa vong    : b692cf0b643dbdf1be9bc5006830b3fe
+      Het vong     : 4915598f55e5d7a0daca94fa1f0a63f7
+    Vong 3
+      Sau SubBytes : 3b59cb73fcd90ee05774222dc067fb68
+      Sau ShiftRows: 3bd92268fc74fb735767cbe0c0590e2d
+      Sau MixColumns: 4c9c1e66f771f0762c3f868e534df256
+      Khoa vong    : b6ff744ed2c2c9bf6c590cbf0469bf41
+      Het vong     : fa636a2825b339c940668a3157244d17
+    Vong 4
+      Sau SubBytes : 2dfb02343f6d12dd09337ec75b36e3f0
+      Sau ShiftRows: 2d6d7ef03f33e334093602dd5bfb12c7
+      Sau MixColumns: 6385b79ffc538df997be478e7547d691
+      Khoa vong    : 47f7f7bc95353e03f96c32bcfd058dfd
+      Het vong     : 247240236966b3fa6ed2753288425b6c
+    Vong 5
+      Sau SubBytes : 36400926f9336d2d9fb59d23c42c3950
+      Sau ShiftRows: 36339d50f9b539269f2c092dc4406d23
+      Sau MixColumns: f4bcd45432e554d075f1d6c51dd03b3c
+      Khoa vong    : 3caaa3e8a99f9deb50f3af57adf622aa
+      Het vong     : c81677bc9b7ac93b25027992b0261996
+    Vong 6
+      Sau SubBytes : e847f56514dadde23f77b64fe7f7d490
+      Sau ShiftRows: e8dab6901477d4653ff7f5e2e747dd4f
+      Sau MixColumns: 9816ee7400f87f556b2c049c8e5ad036
+      Khoa vong    : 5e390f7df7a69296a7553dc10aa31f6b
+      Het vong     : c62fe109f75eedc3cc79395d84f9cf5d
+    Vong 7
+      Sau SubBytes : b415f8016858552e4bb6124c5f998a4c
+      Sau ShiftRows: b458124c68b68a014b99f82e5f15554c
+      Sau MixColumns: c57e1c159a9bd286f05f4be098c63439
+      Khoa vong    : 14f9701ae35fe28c440adf4d4ea9c026
+      Het vong     : d1876c0f79c4300ab45594add66ff41f
+    Vong 8
+      Sau SubBytes : 3e175076b61c04678dfc2295f6a8bfc0
+      Sau ShiftRows: 3e1c22c0b6fcbf768da85067f6170495
+      Sau MixColumns: baa03de7a1f9b56ed5512cba5f414d23
+      Khoa vong    : 47438735a41c65b9e016baf4aebf7ad2
+      Het vong     : fde3bad205e5d0d73547964ef1fe37f1
+    Vong 9
+      Sau SubBytes : 5411f4b56bd9700e96a0902fa1bb9aa1
+      Sau ShiftRows: 54d990a16ba09ab596bbf40ea111702f
+      Sau MixColumns: e9f74eec023020f61bf2ccf2353c21c7
+      Khoa vong    : 549932d1f08557681093ed9cbe2c974e
+      Het vong     : bd6e7c3df2b5779e0b61216e8b10b689
+    Vong 10
+      Sau SubBytes : 7a9f102789d5f50b2beffd9f3dca4ea7
+      Sau ShiftRows: 7ad5fda789ef4e272bca100b3d9ff59f
+      Khoa vong    : 13111d7fe3944a17f307a78b4d2b30c5
+      Het vong     : 69c4e0d86a7b0430d8cdb78070b4c55a
+  [AES] ra = 69c4e0d86a7b0430d8cdb78070b4c55a
+  AES ma hoa = 69c4e0d86a7b0430d8cdb78070b4c55a  -> KHOP
+  [AES] Giai ma khoi: vao = 69c4e0d86a7b0430d8cdb78070b4c55a
+      c ^ k10      : 7ad5fda789ef4e272bca100b3d9ff59f
+    Vong 1 (nguoc)
+      InvShiftRows : 7a9f102789d5f50b2beffd9f3dca4ea7
+      InvSubBytes  : bd6e7c3df2b5779e0b61216e8b10b689
+      Sau AddKey   : e9f74eec023020f61bf2ccf2353c21c7
+      InvMixColumns: 54d990a16ba09ab596bbf40ea111702f
+    Vong 2 (nguoc)
+      InvShiftRows : 5411f4b56bd9700e96a0902fa1bb9aa1
+      InvSubBytes  : fde3bad205e5d0d73547964ef1fe37f1
+      Sau AddKey   : baa03de7a1f9b56ed5512cba5f414d23
+      InvMixColumns: 3e1c22c0b6fcbf768da85067f6170495
+    Vong 3 (nguoc)
+      InvShiftRows : 3e175076b61c04678dfc2295f6a8bfc0
+      InvSubBytes  : d1876c0f79c4300ab45594add66ff41f
+      Sau AddKey   : c57e1c159a9bd286f05f4be098c63439
+      InvMixColumns: b458124c68b68a014b99f82e5f15554c
+    Vong 4 (nguoc)
+      InvShiftRows : b415f8016858552e4bb6124c5f998a4c
+      InvSubBytes  : c62fe109f75eedc3cc79395d84f9cf5d
+      Sau AddKey   : 9816ee7400f87f556b2c049c8e5ad036
+      InvMixColumns: e8dab6901477d4653ff7f5e2e747dd4f
+    Vong 5 (nguoc)
+      InvShiftRows : e847f56514dadde23f77b64fe7f7d490
+      InvSubBytes  : c81677bc9b7ac93b25027992b0261996
+      Sau AddKey   : f4bcd45432e554d075f1d6c51dd03b3c
+      InvMixColumns: 36339d50f9b539269f2c092dc4406d23
+    Vong 6 (nguoc)
+      InvShiftRows : 36400926f9336d2d9fb59d23c42c3950
+      InvSubBytes  : 247240236966b3fa6ed2753288425b6c
+      Sau AddKey   : 6385b79ffc538df997be478e7547d691
+      InvMixColumns: 2d6d7ef03f33e334093602dd5bfb12c7
+    Vong 7 (nguoc)
+      InvShiftRows : 2dfb02343f6d12dd09337ec75b36e3f0
+      InvSubBytes  : fa636a2825b339c940668a3157244d17
+      Sau AddKey   : 4c9c1e66f771f0762c3f868e534df256
+      InvMixColumns: 3bd92268fc74fb735767cbe0c0590e2d
+    Vong 8 (nguoc)
+      InvShiftRows : 3b59cb73fcd90ee05774222dc067fb68
+      InvSubBytes  : 4915598f55e5d7a0daca94fa1f0a63f7
+      Sau AddKey   : ff87968431d86a51645151fa773ad009
+      InvMixColumns: a7be1a6997ad739bd8c9ca451f618b61
+    Vong 9 (nguoc)
+      InvShiftRows : a761ca9b97be8b45d8ad1a611fc97369
+      InvSubBytes  : 89d810e8855ace682d1843d8cb128fe4
+      Sau AddKey   : 5f72641557f5bc92f7be3b291db9f91a
+      InvMixColumns: 6353e08c0960e104cd70b751bacad0e7
+    Vong 10 (nguoc)
+      InvShiftRows : 63cab7040953d051cd60e0e7ba70e18c
+      InvSubBytes  : 00102030405060708090a0b0c0d0e0f0
+      Sau AddKey   : 00112233445566778899aabbccddeeff
+  [AES] ra = 00112233445566778899aabbccddeeff
+  AES giai ma = 00112233445566778899aabbccddeeff -> KHOP
+
+--- AES-128: vi du tren bang 1, khoa 0, p = 0x...0011 (vong 1 phai ra e0e138d9 01000000 01000000 01000000) ---
+  [AES] Mo rong khoa: khoa = 00000000000000000000000000000000
+    k0  = 00000000000000000000000000000000
+    k1  = 62636363626363636263636362636363
+    k2  = 9b9898c9f9fbfbaa9b9898c9f9fbfbaa
+    k3  = 90973450696ccffaf2f457330b0fac99
+    k4  = ee06da7b876a1581759e42b27e91ee2b
+    k5  = 7f2e2b88f8443e098dda7cbbf34b9290
+    k6  = ec614b851425758c99ff09376ab49ba7
+    k7  = 217517873550620bacaf6b3cc61bf09b
+    k8  = 0ef903333ba9613897060a04511dfa9f
+    k9  = b1d4d8e28a7db9da1d7bb3de4c664941
+    k10 = b4ef5bcb3e92e21123e951cf6f8f188e
+  [AES] Ma hoa khoi: vao = 00000000000000000000000000000011
+      p ^ k0       : 00000000000000000000000000000011
+    Vong 1
+      Sau SubBytes : 63636363636363636363636363636382
+      Sau ShiftRows: 63636382636363636363636363636363
+      Sau MixColumns: 82825bba636363636363636363636363
+      Khoa vong    : 62636363626363636263636362636363
+      Het vong     : e0e138d9010000000100000001000000
+    Vong 2
+      Sau SubBytes : e1f807357c6363637c6363637c636363
+      Sau ShiftRows: e16363637c6363357c6307637cf86363
+      Sau MixColumns: 7ce1e1fe0b2a86ee39d0b426eb51e7d9
+      Khoa vong    : 9b9898c9f9fbfbaa9b9898c9f9fbfbaa
+      Het vong     : e7797937f2d17d44a2482cef12aa1c73
+    Vong 3
+      Sau SubBytes : 94b6b69a893eff1b3a5271dfc9ac9c8f
+      Sau ShiftRows: 943e718f89529c9a3aacb61bc9b6ffdf
+      Sau MixColumns: 8ff4c2edf9084d6136a3cc62687be0ac
+      Khoa vong    : 90973450696ccffaf2f457330b0fac99
+      Het vong     : 1f63f6bd9064829bc4579b5163744c35
+    Vong 4
+      Sau SubBytes : c0fb427a604313141c5b14d1fb922996
+      Sau ShiftRows: c0431496605b297a1c924214fbfb13d1
+      Sau MixColumns: dcec0a3b7ed7e726c3f136dc39f24e47
+      Khoa vong    : ee06da7b876a1581759e42b27e91ee2b
+      Het vong     : 32ead040f9bdf2a7b66f746e4763a06c
+    Vong 5
+      Sau SubBytes : 23877009997a895c4ea8929fa0fbe050
+      Sau ShiftRows: 237a925099a8e0094efb705ca087899f
+      Sau MixColumns: 0a2a962d23e0f1eaa66fb1e1dfaa94d0
+      Khoa vong    : 7f2e2b88f8443e098dda7cbbf34b9290
+      Het vong     : 7504bda5dba4cfe32bb5cd5a2ce10640
+    Vong 6
+      Sau SubBytes : 9df27a06b9498a11f1d5bdbe71f86f09
+      Sau ShiftRows: 9d49bd09b9d56f06f1f87a1171f28abe
+      Sau MixColumns: 4edaae5a64bfb8668185cea8dbb5558c
+      Khoa vong    : ec614b851425758c99ff09376ab49ba7
+      Het vong     : a2bbe5df709acdea187ac79fb101ce2b
+    Vong 7
+      Sau SubBytes : 3aead99e51b8bd87addac6dbc87c8bf1
+      Sau ShiftRows: 3ab8c6f151da8b9ead7cd987c8eabddb
+      Sau MixColumns: 90f11dc9c2e63f859ba2ea5cc80035b9
+      Khoa vong    : 217517873550620bacaf6b3cc61bf09b
+      Het vong     : b1840a4ef7b65d8e370d81600e1bc522
+    Vong 8
+      Sau SubBytes : c85f672f684e4c199ad70cd0abafa693
+      Sau ShiftRows: c84e0c9368d7a62f9aaf6719ab5f4cd0
+      Sau MixColumns: c6d3303c3b039997bb6fd04f3011074e
+      Khoa vong    : 0ef903333ba9613897060a04511dfa9f
+      Het vong     : c82a330f00aaf8af2c69da4b610cfdd1
+    Vong 9
+      Sau SubBytes : e8e5c37663ac417971f957b3effe543e
+      Sau ShiftRows: e8ac573e63f9547671fec379efe541b3
+      Sau MixColumns: 4d6ca8a4f400a8e441b1995c034e46f3
+      Khoa vong    : b1d4d8e28a7db9da1d7bb3de4c664941
+      Het vong     : fcb870467e7d113e5cca2a824f280fb2
+    Vong 10
+      Sau SubBytes : b06c515af3ff82b24a74e51384347637
+      Sau ShiftRows: b0ffe537f374765a4a3451b2846c8213
+      Khoa vong    : b4ef5bcb3e92e21123e951cf6f8f188e
+      Het vong     : 0410befccde6944b69dd007debe39a9d
+  [AES] ra = 0410befccde6944b69dd007debe39a9d
+
+--- AES-128: vi du tren bang 2, khoa 0, p = 0x...1111 (vong 1 phai ra e0e138d9 e038d9e1 01000000 01000000) ---
+  [AES] Ma hoa khoi: vao = 00000000000000000000000000001111
+      p ^ k0       : 00000000000000000000000000001111
+    Vong 1
+      Sau SubBytes : 63636363636363636363636363638282
+      Sau ShiftRows: 63636382636382636363636363636363
+      Sau MixColumns: 82825bba825bba826363636363636363
+      Khoa vong    : 62636363626363636263636362636363
+      Het vong     : e0e138d9e038d9e10100000001000000
+    Vong 2
+      Sau SubBytes : e1f80735e10735f87c6363637c636363
+      Sau ShiftRows: e1076363e16363357c6307f87cf83563
+      Sau MixColumns: d029859a2ab71b52a24b020bbdab4b8f
+      Khoa vong    : 9b9898c9f9fbfbaa9b9898c9f9fbfbaa
+      Het vong     : 4bb11d53d34ce0f839d39ac24450b025
+    Vong 3
+      Sau SubBytes : b3c8a4ed6629e1411266b8251b53e73f
+      Sau ShiftRows: b329b83f6666e7ed1253a4411bc8e125
+      Sau MixColumns: 810db0216c75f9ea3402d143b18d654e
+      Khoa vong    : 90973450696ccffaf2f457330b0fac99
+      Het vong     : 119a847105193610c6f68670ba82c9d7
+    Vong 4
+      Sau SubBytes : 82b85fa36bd405cab4424451f413dd0e
+      Sau ShiftRows: 82d4440e6b42dda3b4135fcaf4b80551
+      Sau MixColumns: 32f3cc116e30767fd3b95c0474c1b518
+      Khoa vong    : ee06da7b876a1581759e42b27e91ee2b
+      Het vong     : dcf5166ae95a63fea6271eb60a505b33
+    Vong 5
+      Sau SubBytes : 86e647021ebefbbb24cc724e675339c3
+      Sau ShiftRows: 86be72c31ecc3902245347bb67e6fb4e
+      Sau MixColumns: 7fb482c048d4a6d341f02f154ae8be28
+      Khoa vong    : 7f2e2b88f8443e098dda7cbbf34b9290
+      Het vong     : 009aa948b09098dacc2a53aeb9a32cb8
+    Vong 6
+      Sau SubBytes : 63b8d352e76046574be5ede4560a716c
+      Sau ShiftRows: 6360ed6ce7e571524b0ad35756b846e4
+      Sau MixColumns: e7e376f0c2f716020c6605aadd1355d7
+      Khoa vong    : ec614b851425758c99ff09376ab49ba7
+      Het vong     : 0b823d75d6d2638e95990c9db7a7ce70
+    Vong 7
+      Sau SubBytes : 2b13279df6b5fb192aeefe5ea95c8b51
+      Sau ShiftRows: 2bb5fe51f6ee8b9d2a5c2719a913fb5e
+      Sau MixColumns: 3d128a94c82aa9458ee21337d9c7b5b4
+      Khoa vong    : 217517873550620bacaf6b3cc61bf09b
+      Het vong     : 1c679d13fd7acb4e224d780b1fdc452f
+    Vong 8
+      Sau SubBytes : 9c855e7d54da1f2f93e3bc2bc0866e15
+      Sau ShiftRows: 9cdabc1554e36e7d93865e2fc0851f2b
+      Sau MixColumns: fff91af38546ec8bdd49d8283bdb0697
+      Khoa vong    : 0ef903333ba9613897060a04511dfa9f
+      Het vong     : f10019c0beef8db34a4fd22c6ac6fc08
+    Vong 9
+      Sau SubBytes : a163d4baaedf5d6dd684b57102b4b030
+      Sau ShiftRows: a1dfb530ae84b0bad6b4d46d02635d71
+      Sau MixColumns: a6f05ff2dacc84b2c9af66db8d5248da
+      Khoa vong    : b1d4d8e28a7db9da1d7bb3de4c664941
+      Het vong     : 1724871050b13d68d4d4d505c134019b
+    Vong 10
+      Sau SubBytes : f03617ca53c827454848036b78187c14
+      Sau ShiftRows: f0c8031453487cca481817457836276b
+      Khoa vong    : b4ef5bcb3e92e21123e951cf6f8f188e
+      Het vong     : 442758df6dda9edb6bf1468a17b93fe5
+  [AES] ra = 442758df6dda9edb6bf1468a17b93fe5
+
+--- Kiem dinh them (khong in tung buoc) ---
+  AES FIPS-197 Phu luc B ma hoa                  -> KHOP
+  AES FIPS-197 Phu luc B giai ma                 -> KHOP
+
+===== 2. KIEM DINH CHE DO CBC, CTR BANG VECTOR CHUAN =====
+  AES-CBC, NIST SP 800-38A F.2.1 (64 byte dau)   -> KHOP
+  AES-CTR, NIST SP 800-38A F.5.1                 -> KHOP
+  DES-CBC, FIPS 81 (24 byte dau)                 -> KHOP
+
+===== 3. MA HOA CHUOI TEXT BAT KY =====
+Chuoi = "Mat ma DES va AES 2026" (22 byte)
+Hex   = 4d6174206d6120444553207661204145532032303236
+
+>>>>>>>>>> DES (khoa 133457799BBCDFF1) <<<<<<<<<<
+  [DES] Lap lich khoa: khoa = 133457799BBCDFF1
+    C0 = F0CCAAF  D0 = 556678F
+    Vong  1: C = E19955F  D = AACCF1E  K = 1B02EFFC7072
+    Vong  2: C = C332ABF  D = 5599E3D  K = 79AED9DBC9E5
+    Vong  3: C = 0CCAAFF  D = 56678F5  K = 55FC8A42CF99
+    Vong  4: C = 332ABFC  D = 599E3D5  K = 72ADD6DB351D
+    Vong  5: C = CCAAFF0  D = 6678F55  K = 7CEC07EB53A8
+    Vong  6: C = 32ABFC3  D = 99E3D55  K = 63A53E507B2F
+    Vong  7: C = CAAFF0C  D = 678F556  K = EC84B7F618BC
+    Vong  8: C = 2ABFC33  D = 9E3D559  K = F78A3AC13BFB
+    Vong  9: C = 557F866  D = 3C7AAB3  K = E0DBEBEDE781
+    Vong 10: C = 55FE199  D = F1EAACC  K = B1F347BA464F
+    Vong 11: C = 57F8665  D = C7AAB33  K = 215FD3DED386
+    Vong 12: C = 5FE1995  D = 1EAACCF  K = 7571F59467E9
+    Vong 13: C = 7F86655  D = 7AAB33C  K = 97C5D1FABA41
+    Vong 14: C = FE19955  D = EAACCF1  K = 5F43B7F2E73A
+    Vong 15: C = F866557  D = AAB33C7  K = BF918D3D3F0A
+    Vong 16: C = F0CCAAF  D = 556678F  K = CB3D8B0E17F5
+
+######## DES - CHE DO CBC ########
+IV = 1234567890abcdef
+--- Ma hoa ---
+[CBC ma hoa] Khoi 1
+  P_i           = 4d6174206d612044
+  C_(i-1)       = 1234567890abcdef
+  P_i ^ C_(i-1) = 5f552258fdcaedab
+  [DES] Ma hoa khoi: vao = 5f552258fdcaedab
+    Sau IP = 7B1B53D3F0D4F9A5  L0 = 7B1B53D3  R0 = F0D4F9A5
+      E(R)^K = E11446834D79  S = 3C234403  f = 804E0A1E
+    Vong  1: L = F0D4F9A5  R = FB5559CD
+      E(R)^K = 86C47374F7BE  S = FD248518  f = 0B88F21E
+    Vong  2: L = FB5559CD  R = FB5C0BBB
+      E(R)^K = AA967247B26E  S = 63C15042  f = E017C300
+    Vong  3: L = FB5C0BBB  R = 1B429ACD
+      E(R)^K = FDC7D3946347  S = D517CF18  f = 9FE4F01A
+    Vong  4: L = 1B429ACD  R = 64B8FBA1
+      E(R)^K = CC79F6942EAA  S = B70EC15C  f = 4BD47272
+    Vong  5: L = 64B8FBA1  R = 5096E8BF
+      E(R)^K = C9B193256ED1  S = C9E7442C  f = 88CDD52C
+    Vong  6: L = 5096E8BF  R = EC752E8D
+      E(R)^K = 19071D63CCE7  S = 192EDB57  f = 337E7866
+    Vong  7: L = EC752E8D  R = 63E890D9
+      E(R)^K = 47F56B8B2D09  S = A951206A  f = 8C9B4680
+    Vong  8: L = 63E890D9  R = 60EE680D
+      E(R)^K = 50CCB7D8E7DB  S = 631B586E  f = FC56C660
+    Vong  9: L = 60EE680D  R = 9FBE56B9
+      E(R)^K = 7E0EBB9093BC  S = 80A717D5  f = A2F0392D
+    Vong 10: L = 9FBE56B9  R = C21E5120
+      E(R)^K = 411F2FF4FA87  S = 3CE85538  f = 2A0D275E
+    Vong 11: L = C21E5120  R = B5B371E7
+      E(R)^K = AFCC532E58E6  S = 924772B1  f = E2E51C83
+    Vong 12: L = B5B371E7  R = 20FB4DA3
+      E(R)^K = 07D2275F0747  S = 0E66A788  f = 4969309D
+    Vong 13: L = 20FB4DA3  R = FCDA417A
+      E(R)^K = 20D543D2CCCF  S = 2858CC54  f = 171D0268
+    Vong 14: L = FCDA417A  R = 37E64FCB
+      E(R)^K = 256E8118C15C  S = EDAD16BC  f = AAA8D77D
+    Vong 15: L = 37E64FCB  R = 56729607
+      E(R)^K = 61FE2E44D7FB  S = 555D5965  f = B415FC72
+    Vong 16: L = 56729607  R = 83F3B3B9
+    R16||L16 (truoc IP^-1) = 83F3B3B956729607
+  [DES] ra = 57fe8a01bd35b05d
+  C_i           = 57fe8a01bd35b05d
+
+[CBC ma hoa] Khoi 2
+  P_i           = 4553207661204145
+  C_(i-1)       = 57fe8a01bd35b05d
+  P_i ^ C_(i-1) = 12adaa77dc15f118
+  [DES] Ma hoa khoi: vao = 12adaa77dc15f118
+    Sau IP = 58F93A6A564E960D  L0 = 58F93A6A  R0 = 564E960D
+      E(R)^K = B1C0B2B6B028  S = 25012549  f = 88106A98
+    Vong  1: L = 564E960D  R = D0E950F2
+      E(R)^K = 13B98B71DE40  S = D59FE3ED  f = 8DF4FDF3
+    Vong  2: L = D0E950F2  R = DBBA6BFE
+      E(R)^K = 3A817E77B064  S = 8A0480D4  f = 43981021
+    Vong  3: L = DBBA6BFE  R = 937140D3
+      E(R)^K = B8C6747B23BA  S = B3C390D3  f = E3D34B03
+    Vong  4: L = 937140D3  R = 386920FD
+      E(R)^K = E3EF557B4452  S = 3F2294E9  f = 69584E1F
+    Vong  5: L = 386920FD  R = FA290ECC
+      E(R)^K = 1CE46CD5AD76  S = 4427070D  f = 8860B83C
+    Vong  6: L = FA290ECC  R = B00998C1
+      E(R)^K = 3684E4390EBF  S = DA89605B  f = CA9E89C2
+    Vong  7: L = B00998C1  R = 30B7870E
+      E(R)^K = ED9F9501D3A7  S = 067223D7  f = 467328B5
+    Vong  8: L = 30B7870E  R = F67AB074
+      E(R)^K = 9A181EB7E428  S = 8DDF2639  f = 8EE95DD8
+    Vong  9: L = F67AB074  R = BE5EDAD6
+      E(R)^K = EE31BAD510E2  S = 08E2060B  f = 086B090C
+    Vong 10: L = BE5EDAD6  R = FE11B978
+      E(R)^K = 5E9F7001F877  S = B32F2860  f = D0D056C6
+    Vong 11: L = FE11B978  R = 6E8E8C10
+      E(R)^K = 40A5A8D1E749  S = 3B7CCB8A  f = 5D2F7247
+    Vong 12: L = 6E8E8C10  R = A33ECB3F
+      E(R)^K = 47AC2C9FD3BE  S = A3B778D8  f = FED45385
+    Vong 13: L = A33ECB3F  R = 905ADF95
+      E(R)^K = 9541429D1B91  S = 820D76EC  f = E8B414E9
+    Vong 14: L = 905ADF95  R = 4B8ADFD6
+      E(R)^K = 9AEDD852C1A6  S = 813B3CE1  f = B4D04CCD
+    Vong 15: L = 4B8ADFD6  R = 248A9358
+      E(R)^K = DBA9DE447D05  S = 730F526D  f = E874DE62
+    Vong 16: L = 248A9358  R = A3FE01B4
+    R16||L16 (truoc IP^-1) = A3FE01B4248A9358
+  [DES] ra = 4c7891321bd11279
+  C_i           = 4c7891321bd11279
+
+[CBC ma hoa] Khoi 3
+  P_i           = 5320323032360202
+  C_(i-1)       = 4c7891321bd11279
+  P_i ^ C_(i-1) = 1f58a30229e7107b
+  [DES] Ma hoa khoi: vao = 1f58a30229e7107b
+    Sau IP = A2C321B524B493AD  L0 = A2C321B5  R0 = 24B493AD
+      E(R)^K = 8B9746B60D28  S = 10F32969  f = 9C512D86
+    Vong  1: L = 24B493AD  R = 3E920C33
+      E(R)^K = E67A7DDE4843  S = A1629F6F  f = 39F36E2C
+    Vong  2: L = 3E920C33  R = 1D47FD81
+      E(R)^K = DA5685BD739B  S = 7A4BDEDE  f = FB7F826B
+    Vong  3: L = 1D47FD81  R = C5ED8E58
+      E(R)^K = 12128D1EF7EC  S = DD30CA6E  f = 1DBEC436
+    Vong  4: L = C5ED8E58  R = 00F939B7
+      E(R)^K = FCFBF5746E06  S = DE758F04  f = D5A9B03E
+    Vong  5: L = 00F939B7  R = 10443E66
+      E(R)^K = 69A7364FB823  S = 902E0011  f = 02C01846
+    Vong  6: L = 10443E66  R = 023921F1
+      E(R)^K = 6CC54566271E  S = 535B3E67  f = F473CCEA
+    Vong  7: L = 023921F1  R = E437F28C
+      E(R)^K = 870B953B6FA2  S = F5026A2B  f = 18E6CE92
+    Vong  8: L = E437F28C  R = 1ADFEF63
+      E(R)^K = 6F8D14180C87  S = 59281CF8  f = 3A18C44F
+    Vong  9: L = 1ADFEF63  R = DE2F36C3
+      E(R)^K = 5E3219209048  S = B86177D6  f = A2BF22AF
+    Vong 10: L = DE2F36C3  R = B860CDCC
+      E(R)^K = 7E5CD2BB6DDF  S = 8AF28AF2  f = 57FB0505
+    Vong 11: L = B860CDCC  R = 89D433C6
+      E(R)^K = 304F5D8E19E4  S = B82E8484  f = 01C8126F
+    Vong 12: L = 89D433C6  R = B9A8DFA3
+      E(R)^K = 48F880954746  S = AE67C384  f = C1ED3235
+    Vong 13: L = B9A8DFA3  R = 483901F3
+      E(R)^K = FA424572D89C  S = 073BEF4C  f = DD7460FC
+    Vong 14: L = 483901F3  R = 64DCBF5F
+      E(R)^K = 0F077462D5F4  S = F5F3DFCA  f = BDF7E31F
+    Vong 15: L = 64DCBF5F  R = F5CEE2EC
+      E(R)^K = B183D67E40AC  S = 2CA56FBE  f = 9A2E37BD
+    Vong 16: L = F5CEE2EC  R = FEF288E2
+    R16||L16 (truoc IP^-1) = FEF288E2F5CEE2EC
+  [DES] ra = 8079e266d0dbfbff
+  C_i           = 8079e266d0dbfbff
+
+Ban ma CBC (24 byte) = 57fe8a01bd35b05d4c7891321bd112798079e266d0dbfbff
+--- Giai ma ---
+[CBC giai ma] Khoi 1
+  C_i           = 57fe8a01bd35b05d
+  C_(i-1)       = 1234567890abcdef
+  [DES] Giai ma khoi: vao = 57fe8a01bd35b05d
+    Sau IP = 83F3B3B956729607  L0 = 83F3B3B9  R0 = 56729607
+      E(R)^K = 61FE2E44D7FB  S = 555D5965  f = B415FC72
+    Vong  1: L = 56729607  R = 37E64FCB
+      E(R)^K = 256E8118C15C  S = EDAD16BC  f = AAA8D77D
+    Vong  2: L = 37E64FCB  R = FCDA417A
+      E(R)^K = 20D543D2CCCF  S = 2858CC54  f = 171D0268
+    Vong  3: L = FCDA417A  R = 20FB4DA3
+      E(R)^K = 07D2275F0747  S = 0E66A788  f = 4969309D
+    Vong  4: L = 20FB4DA3  R = B5B371E7
+      E(R)^K = AFCC532E58E6  S = 924772B1  f = E2E51C83
+    Vong  5: L = B5B371E7  R = C21E5120
+      E(R)^K = 411F2FF4FA87  S = 3CE85538  f = 2A0D275E
+    Vong  6: L = C21E5120  R = 9FBE56B9
+      E(R)^K = 7E0EBB9093BC  S = 80A717D5  f = A2F0392D
+    Vong  7: L = 9FBE56B9  R = 60EE680D
+      E(R)^K = 50CCB7D8E7DB  S = 631B586E  f = FC56C660
+    Vong  8: L = 60EE680D  R = 63E890D9
+      E(R)^K = 47F56B8B2D09  S = A951206A  f = 8C9B4680
+    Vong  9: L = 63E890D9  R = EC752E8D
+      E(R)^K = 19071D63CCE7  S = 192EDB57  f = 337E7866
+    Vong 10: L = EC752E8D  R = 5096E8BF
+      E(R)^K = C9B193256ED1  S = C9E7442C  f = 88CDD52C
+    Vong 11: L = 5096E8BF  R = 64B8FBA1
+      E(R)^K = CC79F6942EAA  S = B70EC15C  f = 4BD47272
+    Vong 12: L = 64B8FBA1  R = 1B429ACD
+      E(R)^K = FDC7D3946347  S = D517CF18  f = 9FE4F01A
+    Vong 13: L = 1B429ACD  R = FB5C0BBB
+      E(R)^K = AA967247B26E  S = 63C15042  f = E017C300
+    Vong 14: L = FB5C0BBB  R = FB5559CD
+      E(R)^K = 86C47374F7BE  S = FD248518  f = 0B88F21E
+    Vong 15: L = FB5559CD  R = F0D4F9A5
+      E(R)^K = E11446834D79  S = 3C234403  f = 804E0A1E
+    Vong 16: L = F0D4F9A5  R = 7B1B53D3
+    R16||L16 (truoc IP^-1) = 7B1B53D3F0D4F9A5
+  [DES] ra = 5f552258fdcaedab
+  D(C_i)        = 5f552258fdcaedab
+  P_i           = 4d6174206d612044
+
+[CBC giai ma] Khoi 2
+  C_i           = 4c7891321bd11279
+  C_(i-1)       = 57fe8a01bd35b05d
+  [DES] Giai ma khoi: vao = 4c7891321bd11279
+    Sau IP = A3FE01B4248A9358  L0 = A3FE01B4  R0 = 248A9358
+      E(R)^K = DBA9DE447D05  S = 730F526D  f = E874DE62
+    Vong  1: L = 248A9358  R = 4B8ADFD6
+      E(R)^K = 9AEDD852C1A6  S = 813B3CE1  f = B4D04CCD
+    Vong  2: L = 4B8ADFD6  R = 905ADF95
+      E(R)^K = 9541429D1B91  S = 820D76EC  f = E8B414E9
+    Vong  3: L = 905ADF95  R = A33ECB3F
+      E(R)^K = 47AC2C9FD3BE  S = A3B778D8  f = FED45385
+    Vong  4: L = A33ECB3F  R = 6E8E8C10
+      E(R)^K = 40A5A8D1E749  S = 3B7CCB8A  f = 5D2F7247
+    Vong  5: L = 6E8E8C10  R = FE11B978
+      E(R)^K = 5E9F7001F877  S = B32F2860  f = D0D056C6
+    Vong  6: L = FE11B978  R = BE5EDAD6
+      E(R)^K = EE31BAD510E2  S = 08E2060B  f = 086B090C
+    Vong  7: L = BE5EDAD6  R = F67AB074
+      E(R)^K = 9A181EB7E428  S = 8DDF2639  f = 8EE95DD8
+    Vong  8: L = F67AB074  R = 30B7870E
+      E(R)^K = ED9F9501D3A7  S = 067223D7  f = 467328B5
+    Vong  9: L = 30B7870E  R = B00998C1
+      E(R)^K = 3684E4390EBF  S = DA89605B  f = CA9E89C2
+    Vong 10: L = B00998C1  R = FA290ECC
+      E(R)^K = 1CE46CD5AD76  S = 4427070D  f = 8860B83C
+    Vong 11: L = FA290ECC  R = 386920FD
+      E(R)^K = E3EF557B4452  S = 3F2294E9  f = 69584E1F
+    Vong 12: L = 386920FD  R = 937140D3
+      E(R)^K = B8C6747B23BA  S = B3C390D3  f = E3D34B03
+    Vong 13: L = 937140D3  R = DBBA6BFE
+      E(R)^K = 3A817E77B064  S = 8A0480D4  f = 43981021
+    Vong 14: L = DBBA6BFE  R = D0E950F2
+      E(R)^K = 13B98B71DE40  S = D59FE3ED  f = 8DF4FDF3
+    Vong 15: L = D0E950F2  R = 564E960D
+      E(R)^K = B1C0B2B6B028  S = 25012549  f = 88106A98
+    Vong 16: L = 564E960D  R = 58F93A6A
+    R16||L16 (truoc IP^-1) = 58F93A6A564E960D
+  [DES] ra = 12adaa77dc15f118
+  D(C_i)        = 12adaa77dc15f118
+  P_i           = 4553207661204145
+
+[CBC giai ma] Khoi 3
+  C_i           = 8079e266d0dbfbff
+  C_(i-1)       = 4c7891321bd11279
+  [DES] Giai ma khoi: vao = 8079e266d0dbfbff
+    Sau IP = FEF288E2F5CEE2EC  L0 = FEF288E2  R0 = F5CEE2EC
+      E(R)^K = B183D67E40AC  S = 2CA56FBE  f = 9A2E37BD
+    Vong  1: L = F5CEE2EC  R = 64DCBF5F
+      E(R)^K = 0F077462D5F4  S = F5F3DFCA  f = BDF7E31F
+    Vong  2: L = 64DCBF5F  R = 483901F3
+      E(R)^K = FA424572D89C  S = 073BEF4C  f = DD7460FC
+    Vong  3: L = 483901F3  R = B9A8DFA3
+      E(R)^K = 48F880954746  S = AE67C384  f = C1ED3235
+    Vong  4: L = B9A8DFA3  R = 89D433C6
+      E(R)^K = 304F5D8E19E4  S = B82E8484  f = 01C8126F
+    Vong  5: L = 89D433C6  R = B860CDCC
+      E(R)^K = 7E5CD2BB6DDF  S = 8AF28AF2  f = 57FB0505
+    Vong  6: L = B860CDCC  R = DE2F36C3
+      E(R)^K = 5E3219209048  S = B86177D6  f = A2BF22AF
+    Vong  7: L = DE2F36C3  R = 1ADFEF63
+      E(R)^K = 6F8D14180C87  S = 59281CF8  f = 3A18C44F
+    Vong  8: L = 1ADFEF63  R = E437F28C
+      E(R)^K = 870B953B6FA2  S = F5026A2B  f = 18E6CE92
+    Vong  9: L = E437F28C  R = 023921F1
+      E(R)^K = 6CC54566271E  S = 535B3E67  f = F473CCEA
+    Vong 10: L = 023921F1  R = 10443E66
+      E(R)^K = 69A7364FB823  S = 902E0011  f = 02C01846
+    Vong 11: L = 10443E66  R = 00F939B7
+      E(R)^K = FCFBF5746E06  S = DE758F04  f = D5A9B03E
+    Vong 12: L = 00F939B7  R = C5ED8E58
+      E(R)^K = 12128D1EF7EC  S = DD30CA6E  f = 1DBEC436
+    Vong 13: L = C5ED8E58  R = 1D47FD81
+      E(R)^K = DA5685BD739B  S = 7A4BDEDE  f = FB7F826B
+    Vong 14: L = 1D47FD81  R = 3E920C33
+      E(R)^K = E67A7DDE4843  S = A1629F6F  f = 39F36E2C
+    Vong 15: L = 3E920C33  R = 24B493AD
+      E(R)^K = 8B9746B60D28  S = 10F32969  f = 9C512D86
+    Vong 16: L = 24B493AD  R = A2C321B5
+    R16||L16 (truoc IP^-1) = A2C321B524B493AD
+  [DES] ra = 1f58a30229e7107b
+  D(C_i)        = 1f58a30229e7107b
+  P_i           = 5320323032360202
+
+Ban ro sau giai ma = "Mat ma DES va AES 2026"
+  CBC: giai ma ra dung chuoi ban dau             -> KHOP
+
+######## DES - CHE DO CTR ########
+Bo dem khoi dau = f0f1f2f3f4f5f6f7
+--- Ma hoa ---
+[CTR ma hoa] Khoi 1
+  bo dem        = f0f1f2f3f4f5f6f7
+  [DES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f7
+    Sau IP = FFFFF0AAFFFF00CC  L0 = FFFFF0AA  R0 = FFFF00CC
+      E(R)^K = 64FD117C662B  S = 9E246F5A  f = 5ABE309E
+    Vong  1: L = FFFF00CC  R = A541C034
+      E(R)^K = 2904DA3BC84C  S = F98C6B6B  f = 18BEFFC2
+    Vong  2: L = A541C034  R = E741FF0E
+      E(R)^K = 251689BD27C4  S = EC46DD68  f = 39DDB618
+    Vong  3: L = E741FF0E  R = 9C9C762C
+      E(R)^K = 3D392EE1F444  S = 104D68E8  f = 981514C3
+    Vong  4: L = 9C9C762C  R = 7F54EBCD
+      E(R)^K = C306AE9E2DF2  S = F54D7EF6  f = B2B7D6FB
+    Vong  5: L = 7F54EBCD  R = 2E2BA0D7
+      E(R)^K = F66469806D81  S = 6B2A4F81  f = 506CEA4D
+    Vong  6: L = 2E2BA0D7  R = 2F380180
+      E(R)^K = F96D47F624BC  S = 0DE55EC5  f = B03D593D
+    Vong  7: L = 2F380180  R = 9E16F9EA
+      E(R)^K = B84A97BE04AE  S = B8FCD9C2  f = 359F3347
+    Vong  8: L = 9E16F9EA  R = 1AA732C7
+      E(R)^K = 6F8EE577B18F  S = 595080E4  f = 0519C423
+    Vong  9: L = 1AA732C7  R = 9B0F3DC9
+      E(R)^K = 7E9B1925F81C  S = 8331481C  f = DE844024
+    Vong 10: L = 9B0F3DC9  R = C42372E3
+      E(R)^K = C1DED5648481  S = FB5239C1  f = 74D9EA83
+    Vong 11: L = C42372E3  R = EFD6D74A
+      E(R)^K = 008F58FE8DBC  S = E62B3285  f = E0E08AF5
+    Vong 12: L = EFD6D74A  R = 24C3F816
+      E(R)^K = 8753D605BAED  S = F7A5EB48  f = D9B4F396
+    Vong 13: L = 24C3F816  R = 366224DC
+      E(R)^K = 4580B3E271C2  S = AC046C72  f = 129E1698
+    Vong 14: L = 366224DC  R = 365DEE8E
+      E(R)^K = A55376C8EB56  S = 416E98AE  f = 3943D465
+    Vong 15: L = 365DEE8E  R = 0F21F0B9
+      E(R)^K = 4ED488F40207  S = 64D05CF8  f = 3E158719
+    Vong 16: L = 0F21F0B9  R = 08486997
+    R16||L16 (truoc IP^-1) = 084869970F21F0B9
+  [DES] ra = a78181d60b2e1c0b
+  luong khoa    = a78181d60b2e1c0b
+  vao           = 4d6174206d612044
+  ra            = eae0f5f6664f3c4f
+
+[CTR ma hoa] Khoi 2
+  bo dem        = f0f1f2f3f4f5f6f8
+  [DES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f8
+    Sau IP = FFFF702AFFFF804C  L0 = FFFF702A  R0 = FFFF804C
+      E(R)^K = 64FD103C722B  S = 9E2112FA  f = EABA0417
+    Vong  1: L = FFFF804C  R = 1545743D
+      E(R)^K = F304D361481F  S = 5587D312  f = A366F112
+    Vong  2: L = 1545743D  R = 5C99715E
+      E(R)^K = 7A6878F8E565  S = 7B15E85E  f = DF1ED2A2
+    Vong  3: L = 5C99715E  R = CA5BA69F
+      E(R)^K = 97EF210BE1E2  S = 8FE3C67B  f = CBFF4D1C
+    Vong  4: L = CA5BA69F  R = 97663C42
+      E(R)^K = 36070BF4D1AD  S = D02F59E8  f = B8D4B447
+    Vong  5: L = 97663C42  R = 728F12D8
+      E(R)^K = 59F160DA2DDF  S = C50A5EF2  f = 32F6C459
+    Vong  6: L = 728F12D8  R = A590F81B
+      E(R)^K = 3C381689184B  S = 1DD52663  f = 843B5D9A
+    Vong  7: L = A590F81B  R = F6B44F42
+      E(R)^K = 8D5F92E4D1FE  S = C172A978  f = 1FD1E484
+    Vong  8: L = F6B44F42  R = BA411C9F
+      E(R)^K = 3F99E962737E  S = 100ADC18  f = 3B44004A
+    Vong  9: L = BA411C9F  R = CDF04F08
+      E(R)^K = D44CE79FAE1E  S = 38F67D07  f = 344F3BAE
+    Vong 10: L = CDF04F08  R = 8E0E2731
+      E(R)^K = E49F8FCE3A25  S = AF73F3CE  f = EDFF62B5
+    Vong 11: L = 8E0E2731  R = 200F2DBD
+      E(R)^K = E571AB01DA13  S = AAE123C5  f = C0B92BA5
+    Vong 12: L = 200F2DBD  R = 4EB70C94
+      E(R)^K = B2107F7F2EE9  S = 2DDE6024  f = 044D57F0
+    Vong 13: L = 4EB70C94  R = 24427A4D
+      E(R)^K = CFC1B3CDA560  S = B2E4F757  f = 63B73BAE
+    Vong 14: L = 24427A4D  R = 2D00373A
+      E(R)^K = AA398D27D6FE  S = 689048F8  f = 1E1C8701
+    Vong 15: L = 2D00373A  R = 3A5EFD4C
+      E(R)^K = D47F7671BDAD  S = 372EEB88  f = 596472D7
+    Vong 16: L = 3A5EFD4C  R = 746445ED
+    R16||L16 (truoc IP^-1) = 746445ED3A5EFD4C
+  [DES] ra = 0da07fabe8d97f09
+  luong khoa    = 0da07fabe8d97f09
+  vao           = 4553207661204145
+  ra            = 48f35fdd89f93e4c
+
+[CTR ma hoa] Khoi 3
+  bo dem        = f0f1f2f3f4f5f6f9
+  [DES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f9
+    Sau IP = FFFF70AAFFFF804C  L0 = FFFF70AA  R0 = FFFF804C
+      E(R)^K = 64FD103C722B  S = 9E2112FA  f = EABA0417
+    Vong  1: L = FFFF804C  R = 154574BD
+      E(R)^K = F304D3615C1F  S = 5587DDA2  f = B146F51B
+    Vong  2: L = 154574BD  R = 4EB97557
+      E(R)^K = F02978F86537  S = 51D5EF90  f = 9725F18B
+    Vong  3: L = 4EB97557  R = 82608536
+      E(R)^K = 32EED79B9CB0  S = B15CB6F0  f = 27B156CB
+    Vong  4: L = 82608536  R = 6908239C
+      E(R)^K = 49C457FB2F50  S = A52CE03A  f = 0B8656D4
+    Vong  5: L = 6908239C  R = 89E6D3E2
+      E(R)^K = 269A333A042A  S = E384693C  f = 5A84F7A0
+    Vong  6: L = 89E6D3E2  R = 338CD43C
+      E(R)^K = F6F8EE9C9944  S = 62AD77D8  f = EA34B3CD
+    Vong  7: L = 338CD43C  R = 63D2602F
+      E(R)^K = 47F49EF13AA5  S = A9DF013E  f = 8ECB7760
+    Vong  8: L = 63D2602F  R = BD47A35C
+      E(R)^K = BF71E43D8D78  S = 7C991E0F  f = BC2A8B7A
+    Vong  9: L = BD47A35C  R = DFF8EB55
+      E(R)^K = 5E0CB6CF2CE4  S = B01EF054  f = 27D412E2
+    Vong 10: L = DFF8EB55  R = 9A93B1BE
+      E(R)^K = 6E0B7404EE7B  S = 5083E8E5  f = 91548DA3
+    Vong 11: L = 9A93B1BE  R = 4EAC66F6
+      E(R)^K = 50A4ADA4B045  S = 6BDD1CDD  f = FE19DB69
+    Vong 12: L = 4EAC66F6  R = 648A6AD7
+      E(R)^K = 275185CFECEF  S = E7EBF65D  f = EBF5CBFC
+    Vong 13: L = 648A6AD7  R = A559AD0A
+      E(R)^K = 0FE944274F6F  S = FFDE443D  f = 4ECDDF7A
+    Vong 14: L = A559AD0A  R = 2A47B5AD
+      E(R)^K = 2AD382E78250  S = F45DA14A  f = 8D93B2D2
+    Vong 15: L = 2A47B5AD  R = 28CA1FD8
+      E(R)^K = DE2BDF01E905  S = EE792BBD  f = DEA9AEF5
+    Vong 16: L = 28CA1FD8  R = F4EE1B58
+    R16||L16 (truoc IP^-1) = F4EE1B5828CA1FD8
+  [DES] ra = 0c3c58bf4fd07372
+  luong khoa    = 0c3c58bf4fd07372
+  vao           = 532032303236
+  ra            = 5f1c6a8f7de6
+
+Ban ma CTR (22 byte) = eae0f5f6664f3c4f48f35fdd89f93e4c5f1c6a8f7de6
+--- Giai ma ---
+[CTR giai ma] Khoi 1
+  bo dem        = f0f1f2f3f4f5f6f7
+  [DES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f7
+    Sau IP = FFFFF0AAFFFF00CC  L0 = FFFFF0AA  R0 = FFFF00CC
+      E(R)^K = 64FD117C662B  S = 9E246F5A  f = 5ABE309E
+    Vong  1: L = FFFF00CC  R = A541C034
+      E(R)^K = 2904DA3BC84C  S = F98C6B6B  f = 18BEFFC2
+    Vong  2: L = A541C034  R = E741FF0E
+      E(R)^K = 251689BD27C4  S = EC46DD68  f = 39DDB618
+    Vong  3: L = E741FF0E  R = 9C9C762C
+      E(R)^K = 3D392EE1F444  S = 104D68E8  f = 981514C3
+    Vong  4: L = 9C9C762C  R = 7F54EBCD
+      E(R)^K = C306AE9E2DF2  S = F54D7EF6  f = B2B7D6FB
+    Vong  5: L = 7F54EBCD  R = 2E2BA0D7
+      E(R)^K = F66469806D81  S = 6B2A4F81  f = 506CEA4D
+    Vong  6: L = 2E2BA0D7  R = 2F380180
+      E(R)^K = F96D47F624BC  S = 0DE55EC5  f = B03D593D
+    Vong  7: L = 2F380180  R = 9E16F9EA
+      E(R)^K = B84A97BE04AE  S = B8FCD9C2  f = 359F3347
+    Vong  8: L = 9E16F9EA  R = 1AA732C7
+      E(R)^K = 6F8EE577B18F  S = 595080E4  f = 0519C423
+    Vong  9: L = 1AA732C7  R = 9B0F3DC9
+      E(R)^K = 7E9B1925F81C  S = 8331481C  f = DE844024
+    Vong 10: L = 9B0F3DC9  R = C42372E3
+      E(R)^K = C1DED5648481  S = FB5239C1  f = 74D9EA83
+    Vong 11: L = C42372E3  R = EFD6D74A
+      E(R)^K = 008F58FE8DBC  S = E62B3285  f = E0E08AF5
+    Vong 12: L = EFD6D74A  R = 24C3F816
+      E(R)^K = 8753D605BAED  S = F7A5EB48  f = D9B4F396
+    Vong 13: L = 24C3F816  R = 366224DC
+      E(R)^K = 4580B3E271C2  S = AC046C72  f = 129E1698
+    Vong 14: L = 366224DC  R = 365DEE8E
+      E(R)^K = A55376C8EB56  S = 416E98AE  f = 3943D465
+    Vong 15: L = 365DEE8E  R = 0F21F0B9
+      E(R)^K = 4ED488F40207  S = 64D05CF8  f = 3E158719
+    Vong 16: L = 0F21F0B9  R = 08486997
+    R16||L16 (truoc IP^-1) = 084869970F21F0B9
+  [DES] ra = a78181d60b2e1c0b
+  luong khoa    = a78181d60b2e1c0b
+  vao           = eae0f5f6664f3c4f
+  ra            = 4d6174206d612044
+
+[CTR giai ma] Khoi 2
+  bo dem        = f0f1f2f3f4f5f6f8
+  [DES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f8
+    Sau IP = FFFF702AFFFF804C  L0 = FFFF702A  R0 = FFFF804C
+      E(R)^K = 64FD103C722B  S = 9E2112FA  f = EABA0417
+    Vong  1: L = FFFF804C  R = 1545743D
+      E(R)^K = F304D361481F  S = 5587D312  f = A366F112
+    Vong  2: L = 1545743D  R = 5C99715E
+      E(R)^K = 7A6878F8E565  S = 7B15E85E  f = DF1ED2A2
+    Vong  3: L = 5C99715E  R = CA5BA69F
+      E(R)^K = 97EF210BE1E2  S = 8FE3C67B  f = CBFF4D1C
+    Vong  4: L = CA5BA69F  R = 97663C42
+      E(R)^K = 36070BF4D1AD  S = D02F59E8  f = B8D4B447
+    Vong  5: L = 97663C42  R = 728F12D8
+      E(R)^K = 59F160DA2DDF  S = C50A5EF2  f = 32F6C459
+    Vong  6: L = 728F12D8  R = A590F81B
+      E(R)^K = 3C381689184B  S = 1DD52663  f = 843B5D9A
+    Vong  7: L = A590F81B  R = F6B44F42
+      E(R)^K = 8D5F92E4D1FE  S = C172A978  f = 1FD1E484
+    Vong  8: L = F6B44F42  R = BA411C9F
+      E(R)^K = 3F99E962737E  S = 100ADC18  f = 3B44004A
+    Vong  9: L = BA411C9F  R = CDF04F08
+      E(R)^K = D44CE79FAE1E  S = 38F67D07  f = 344F3BAE
+    Vong 10: L = CDF04F08  R = 8E0E2731
+      E(R)^K = E49F8FCE3A25  S = AF73F3CE  f = EDFF62B5
+    Vong 11: L = 8E0E2731  R = 200F2DBD
+      E(R)^K = E571AB01DA13  S = AAE123C5  f = C0B92BA5
+    Vong 12: L = 200F2DBD  R = 4EB70C94
+      E(R)^K = B2107F7F2EE9  S = 2DDE6024  f = 044D57F0
+    Vong 13: L = 4EB70C94  R = 24427A4D
+      E(R)^K = CFC1B3CDA560  S = B2E4F757  f = 63B73BAE
+    Vong 14: L = 24427A4D  R = 2D00373A
+      E(R)^K = AA398D27D6FE  S = 689048F8  f = 1E1C8701
+    Vong 15: L = 2D00373A  R = 3A5EFD4C
+      E(R)^K = D47F7671BDAD  S = 372EEB88  f = 596472D7
+    Vong 16: L = 3A5EFD4C  R = 746445ED
+    R16||L16 (truoc IP^-1) = 746445ED3A5EFD4C
+  [DES] ra = 0da07fabe8d97f09
+  luong khoa    = 0da07fabe8d97f09
+  vao           = 48f35fdd89f93e4c
+  ra            = 4553207661204145
+
+[CTR giai ma] Khoi 3
+  bo dem        = f0f1f2f3f4f5f6f9
+  [DES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f9
+    Sau IP = FFFF70AAFFFF804C  L0 = FFFF70AA  R0 = FFFF804C
+      E(R)^K = 64FD103C722B  S = 9E2112FA  f = EABA0417
+    Vong  1: L = FFFF804C  R = 154574BD
+      E(R)^K = F304D3615C1F  S = 5587DDA2  f = B146F51B
+    Vong  2: L = 154574BD  R = 4EB97557
+      E(R)^K = F02978F86537  S = 51D5EF90  f = 9725F18B
+    Vong  3: L = 4EB97557  R = 82608536
+      E(R)^K = 32EED79B9CB0  S = B15CB6F0  f = 27B156CB
+    Vong  4: L = 82608536  R = 6908239C
+      E(R)^K = 49C457FB2F50  S = A52CE03A  f = 0B8656D4
+    Vong  5: L = 6908239C  R = 89E6D3E2
+      E(R)^K = 269A333A042A  S = E384693C  f = 5A84F7A0
+    Vong  6: L = 89E6D3E2  R = 338CD43C
+      E(R)^K = F6F8EE9C9944  S = 62AD77D8  f = EA34B3CD
+    Vong  7: L = 338CD43C  R = 63D2602F
+      E(R)^K = 47F49EF13AA5  S = A9DF013E  f = 8ECB7760
+    Vong  8: L = 63D2602F  R = BD47A35C
+      E(R)^K = BF71E43D8D78  S = 7C991E0F  f = BC2A8B7A
+    Vong  9: L = BD47A35C  R = DFF8EB55
+      E(R)^K = 5E0CB6CF2CE4  S = B01EF054  f = 27D412E2
+    Vong 10: L = DFF8EB55  R = 9A93B1BE
+      E(R)^K = 6E0B7404EE7B  S = 5083E8E5  f = 91548DA3
+    Vong 11: L = 9A93B1BE  R = 4EAC66F6
+      E(R)^K = 50A4ADA4B045  S = 6BDD1CDD  f = FE19DB69
+    Vong 12: L = 4EAC66F6  R = 648A6AD7
+      E(R)^K = 275185CFECEF  S = E7EBF65D  f = EBF5CBFC
+    Vong 13: L = 648A6AD7  R = A559AD0A
+      E(R)^K = 0FE944274F6F  S = FFDE443D  f = 4ECDDF7A
+    Vong 14: L = A559AD0A  R = 2A47B5AD
+      E(R)^K = 2AD382E78250  S = F45DA14A  f = 8D93B2D2
+    Vong 15: L = 2A47B5AD  R = 28CA1FD8
+      E(R)^K = DE2BDF01E905  S = EE792BBD  f = DEA9AEF5
+    Vong 16: L = 28CA1FD8  R = F4EE1B58
+    R16||L16 (truoc IP^-1) = F4EE1B5828CA1FD8
+  [DES] ra = 0c3c58bf4fd07372
+  luong khoa    = 0c3c58bf4fd07372
+  vao           = 5f1c6a8f7de6
+  ra            = 532032303236
+
+Ban ro sau giai ma = "Mat ma DES va AES 2026"
+  CTR: giai ma ra dung chuoi ban dau             -> KHOP
+
+>>>>>>>>>> AES-128 (khoa 2b7e151628aed2a6abf7158809cf4f3c) <<<<<<<<<<
+  [AES] Mo rong khoa: khoa = 2b7e151628aed2a6abf7158809cf4f3c
+    k0  = 2b7e151628aed2a6abf7158809cf4f3c
+    k1  = a0fafe1788542cb123a339392a6c7605
+    k2  = f2c295f27a96b9435935807a7359f67f
+    k3  = 3d80477d4716fe3e1e237e446d7a883b
+    k4  = ef44a541a8525b7fb671253bdb0bad00
+    k5  = d4d1c6f87c839d87caf2b8bc11f915bc
+    k6  = 6d88a37a110b3efddbf98641ca0093fd
+    k7  = 4e54f70e5f5fc9f384a64fb24ea6dc4f
+    k8  = ead27321b58dbad2312bf5607f8d292f
+    k9  = ac7766f319fadc2128d12941575c006e
+    k10 = d014f9a8c9ee2589e13f0cc8b6630ca6
+
+######## AES-128 - CHE DO CBC ########
+IV = 000102030405060708090a0b0c0d0e0f
+--- Ma hoa ---
+[CBC ma hoa] Khoi 1
+  P_i           = 4d6174206d6120444553207661204145
+  C_(i-1)       = 000102030405060708090a0b0c0d0e0f
+  P_i ^ C_(i-1) = 4d607623696426434d5a2a7d6d2d4f4a
+  [AES] Ma hoa khoi: vao = 4d607623696426434d5a2a7d6d2d4f4a
+      p ^ k0       : 661e633541caf4e5e6ad3ff564e20076
+    Vong 1
+      Sau SubBytes : 3372fb968374bfd98e9575e643986338
+      Sau ShiftRows: 33747538839563968e98fbd94372bfe6
+      Sau MixColumns: b77ce5244c81715f966a8b43499b65df
+      Khoa vong    : a0fafe1788542cb123a339392a6c7605
+      Het vong     : 17861b33c4d55deeb5c9b27a63f713da
+    Vong 2
+      Sau SubBytes : f044afc31c034c28d5dd37dafb687d57
+      Sau ShiftRows: f00337571cdd7dc3d568af28fb444cda
+      Sau MixColumns: 9ef86491faf965198ec780f3b77d52b1
+      Khoa vong    : f2c295f27a96b9435935807a7359f67f
+      Het vong     : 6c3af163806fdc5ad7f20089c424a4ce
+    Vong 3
+      Sau SubBytes : 5080a1fbcda886be0e8963a71c36498b
+      Sau ShiftRows: 50a8638bcd8949fb0e36a1be1c8086a7
+      Sau MixColumns: ab35b836b3e4c0615924b8e282317977
+      Khoa vong    : 3d80477d4716fe3e1e237e446d7a883b
+      Het vong     : 96b5ff4bf4f23e5f4707c6a6ef4bf14c
+    Vong 4
+      Sau SubBytes : 90d516b3bf89b2cfa0c5b424dfb3a129
+      Sau ShiftRows: 9089b429bfc5a1b3a0b316cfdfd5b224
+      Sau MixColumns: 267711c42365edc34c2875db57871955
+      Khoa vong    : ef44a541a8525b7fb671253bdb0bad00
+      Het vong     : c933b4858b37b6bcfa5950e08c8cb455
+    Vong 5
+      Sau SubBytes : ddc38d973d9a4e652dcb53e164648dfc
+      Sau ShiftRows: dd9a53fc3dcb8d972d648d6564c34ee1
+      Sau MixColumns: bbfbfe5626ab55341e0ce75439ca03f8
+      Khoa vong    : d4d1c6f87c839d87caf2b8bc11f915bc
+      Het vong     : 6f2a38ae5a28c8b3d4fe5fe828331644
+    Vong 6
+      Sau SubBytes : a8e507e4be34e86d48bbcf9b34c3471b
+      Sau ShiftRows: a834cf1bbebb47e448c3076d34e5e89b
+      Sau MixColumns: c391342e12febcf6a4b132c62f5dac7c
+      Khoa vong    : 6d88a37a110b3efddbf98641ca0093fd
+      Het vong     : ae19975403f5820b7f48b487e55d3f81
+    Vong 7
+      Sau SubBytes : e4d488207be6132bd2528d17d94c750c
+      Sau ShiftRows: e4e68d0c7b527520d24c882bd9d41317
+      Sau MixColumns: 63b317445560a3eac8e2e8ffca481299
+      Khoa vong    : 4e54f70e5f5fc9f384a64fb24ea6dc4f
+      Het vong     : 2de7e04a0a3f6a194c44a74d84eeced6
+    Vong 8
+      Sau SubBytes : d894e1d6677502d4291b5ce35f288bf6
+      Sau ShiftRows: d8755cf6671b8bd62928e1d45f9402e3
+      Sau MixColumns: 9e2014adbe01108e1f95bf01f889f1aa
+      Khoa vong    : ead27321b58dbad2312bf5607f8d292f
+      Het vong     : 74f2678c0b8caa5c2ebe4a618704d885
+    Vong 9
+      Sau SubBytes : 928985642b64ac4a31aed6ef17f26197
+      Sau ShiftRows: 9264d6972bae616431f2854a1789acef
+      Sau MixColumns: d2ace32abaabeb7aa0100cb0ed1ef7d9
+      Khoa vong    : ac7766f319fadc2128d12941575c006e
+      Het vong     : 7edb85d9a351375b88c125f1ba42f7b7
+    Vong 10
+      Sau SubBytes : f3b997350ad19a39c4783fa1f42c68a9
+      Sau ShiftRows: f3d13fa90a786835c42c9739f4b99aa1
+      Khoa vong    : d014f9a8c9ee2589e13f0cc8b6630ca6
+      Het vong     : 23c5c601c3964dbc25139bf142da9607
+  [AES] ra = 23c5c601c3964dbc25139bf142da9607
+  C_i           = 23c5c601c3964dbc25139bf142da9607
+
+[CBC ma hoa] Khoi 2
+  P_i           = 5320323032360a0a0a0a0a0a0a0a0a0a
+  C_(i-1)       = 23c5c601c3964dbc25139bf142da9607
+  P_i ^ C_(i-1) = 70e5f431f1a047b62f1991fb48d09c0d
+  [AES] Ma hoa khoi: vao = 70e5f431f1a047b62f1991fb48d09c0d
+      p ^ k0       : 5b9be127d90e951084ee8473411fd331
+    Vong 1
+      Sau SubBytes : 3914f8cc35ab2aca5f285f8f83c066c7
+      Sau ShiftRows: 39ab5fc7352866cc5fc0f8ca83142a8f
+      Sau MixColumns: 0c527e2ab8039e92d71d3156845a49a5
+      Khoa vong    : a0fafe1788542cb123a339392a6c7605
+      Het vong     : aca8803d3057b223f4be086fae363fa0
+    Vong 2
+      Sau SubBytes : 91c2cd27045b3726bfae30a8e40575e0
+      Sau ShiftRows: 915b30e004ae7527bf05cd26e4c237a8
+      Sau MixColumns: 04979118b3fb299981df515e118aab89
+      Khoa vong    : f2c295f27a96b9435935807a7359f67f
+      Het vong     : f65504eac96d90dad8ead12462d35df6
+    Vong 3
+      Sau SubBytes : 42fcf287dd3c605761873e36aa664c42
+      Sau ShiftRows: 423c3e42dd874c876166f257aafc6036
+      Sau MixColumns: bc3ac440f89b50a2cdf7019906dfcc15
+      Khoa vong    : 3d80477d4716fe3e1e237e446d7a883b
+      Het vong     : 81ba833dbf8dae9cd3d47fdd6ba5442e
+    Vong 4
+      Sau SubBytes : 0cf4ec27085de4de6648d2c17f061b31
+      Sau ShiftRows: 0c5dd23108481b276606ecde7ff4e4c1
+      Sau MixColumns: 1ceabdf9f4921f05f49bdae7dc7a0008
+      Khoa vong    : ef44a541a8525b7fb671253bdb0bad00
+      Het vong     : f3ae18b85cc0447a42eaffdc0771ad08
+    Vong 5
+      Sau SubBytes : 0de4ad6c4aba1bda2c871686c5a39530
+      Sau ShiftRows: 0dba16304a87956c2ca3addac5e41b86
+      Sau MixColumns: e968cbdbff974814d147bbd53bbd86bc
+      Khoa vong    : d4d1c6f87c839d87caf2b8bc11f915bc
+      Het vong     : 3db90d238314d5931bb503692a449300
+    Vong 6
+      Sau SubBytes : 2756d726ecfa03dcafd57bf9e51bdc63
+      Sau ShiftRows: 27fa7b63ecd5dc26af1bd7dce55603f9
+      Sau MixColumns: 43268e2e5d04f06a63277e85d1b5a588
+      Khoa vong    : 6d88a37a110b3efddbf98641ca0093fd
+      Het vong     : 2eae2d544c0fce97b8def8c41bb53675
+    Vong 7
+      Sau SubBytes : 31e4d82029768b886c1d411cafd5059d
+      Sau ShiftRows: 3176419d291d05206cd5d888afe48b1c
+      Sau MixColumns: 24837945503c5e23ec2691b2e5e662bd
+      Khoa vong    : 4e54f70e5f5fc9f384a64fb24ea6dc4f
+      Het vong     : 6ad78e4b0f6397d06880de00ab40bef2
+    Vong 8
+      Sau SubBytes : 020e19b376fb887045cd1d636209ae89
+      Sau ShiftRows: 02fb1d8976cdaeb345091970620e8863
+      Sau MixColumns: 864143e9bdad3284f80cee3f3d9ec2e6
+      Khoa vong    : ead27321b58dbad2312bf5607f8d292f
+      Het vong     : 6c9330c808208856c9271b5f4213ebc9
+    Vong 9
+      Sau SubBytes : 50dc04e830b7c4b1ddccafcf2c7de9dd
+      Sau ShiftRows: 50b7afdd30cce9e8dd7d04b12cdcc4cf
+      Sau MixColumns: 1012de492e7b16be939a607c2c1729e9
+      Khoa vong    : ac7766f319fadc2128d12941575c006e
+      Het vong     : bc65b8ba3781ca9fbb4b493d7b4b2987
+    Vong 10
+      Sau SubBytes : 654d6cf49a0c74dbeab33b2721b3a517
+      Sau ShiftRows: 650c3b179ab3a5f4eab36cdb214d7427
+      Khoa vong    : d014f9a8c9ee2589e13f0cc8b6630ca6
+      Het vong     : b518c2bf535d807d0b8c6013972e7881
+  [AES] ra = b518c2bf535d807d0b8c6013972e7881
+  C_i           = b518c2bf535d807d0b8c6013972e7881
+
+Ban ma CBC (32 byte) = 23c5c601c3964dbc25139bf142da9607b518c2bf535d807d0b8c6013972e7881
+--- Giai ma ---
+[CBC giai ma] Khoi 1
+  C_i           = 23c5c601c3964dbc25139bf142da9607
+  C_(i-1)       = 000102030405060708090a0b0c0d0e0f
+  [AES] Giai ma khoi: vao = 23c5c601c3964dbc25139bf142da9607
+      c ^ k10      : f3d13fa90a786835c42c9739f4b99aa1
+    Vong 1 (nguoc)
+      InvShiftRows : f3b997350ad19a39c4783fa1f42c68a9
+      InvSubBytes  : 7edb85d9a351375b88c125f1ba42f7b7
+      Sau AddKey   : d2ace32abaabeb7aa0100cb0ed1ef7d9
+      InvMixColumns: 9264d6972bae616431f2854a1789acef
+    Vong 2 (nguoc)
+      InvShiftRows : 928985642b64ac4a31aed6ef17f26197
+      InvSubBytes  : 74f2678c0b8caa5c2ebe4a618704d885
+      Sau AddKey   : 9e2014adbe01108e1f95bf01f889f1aa
+      InvMixColumns: d8755cf6671b8bd62928e1d45f9402e3
+    Vong 3 (nguoc)
+      InvShiftRows : d894e1d6677502d4291b5ce35f288bf6
+      InvSubBytes  : 2de7e04a0a3f6a194c44a74d84eeced6
+      Sau AddKey   : 63b317445560a3eac8e2e8ffca481299
+      InvMixColumns: e4e68d0c7b527520d24c882bd9d41317
+    Vong 4 (nguoc)
+      InvShiftRows : e4d488207be6132bd2528d17d94c750c
+      InvSubBytes  : ae19975403f5820b7f48b487e55d3f81
+      Sau AddKey   : c391342e12febcf6a4b132c62f5dac7c
+      InvMixColumns: a834cf1bbebb47e448c3076d34e5e89b
+    Vong 5 (nguoc)
+      InvShiftRows : a8e507e4be34e86d48bbcf9b34c3471b
+      InvSubBytes  : 6f2a38ae5a28c8b3d4fe5fe828331644
+      Sau AddKey   : bbfbfe5626ab55341e0ce75439ca03f8
+      InvMixColumns: dd9a53fc3dcb8d972d648d6564c34ee1
+    Vong 6 (nguoc)
+      InvShiftRows : ddc38d973d9a4e652dcb53e164648dfc
+      InvSubBytes  : c933b4858b37b6bcfa5950e08c8cb455
+      Sau AddKey   : 267711c42365edc34c2875db57871955
+      InvMixColumns: 9089b429bfc5a1b3a0b316cfdfd5b224
+    Vong 7 (nguoc)
+      InvShiftRows : 90d516b3bf89b2cfa0c5b424dfb3a129
+      InvSubBytes  : 96b5ff4bf4f23e5f4707c6a6ef4bf14c
+      Sau AddKey   : ab35b836b3e4c0615924b8e282317977
+      InvMixColumns: 50a8638bcd8949fb0e36a1be1c8086a7
+    Vong 8 (nguoc)
+      InvShiftRows : 5080a1fbcda886be0e8963a71c36498b
+      InvSubBytes  : 6c3af163806fdc5ad7f20089c424a4ce
+      Sau AddKey   : 9ef86491faf965198ec780f3b77d52b1
+      InvMixColumns: f00337571cdd7dc3d568af28fb444cda
+    Vong 9 (nguoc)
+      InvShiftRows : f044afc31c034c28d5dd37dafb687d57
+      InvSubBytes  : 17861b33c4d55deeb5c9b27a63f713da
+      Sau AddKey   : b77ce5244c81715f966a8b43499b65df
+      InvMixColumns: 33747538839563968e98fbd94372bfe6
+    Vong 10 (nguoc)
+      InvShiftRows : 3372fb968374bfd98e9575e643986338
+      InvSubBytes  : 661e633541caf4e5e6ad3ff564e20076
+      Sau AddKey   : 4d607623696426434d5a2a7d6d2d4f4a
+  [AES] ra = 4d607623696426434d5a2a7d6d2d4f4a
+  D(C_i)        = 4d607623696426434d5a2a7d6d2d4f4a
+  P_i           = 4d6174206d6120444553207661204145
+
+[CBC giai ma] Khoi 2
+  C_i           = b518c2bf535d807d0b8c6013972e7881
+  C_(i-1)       = 23c5c601c3964dbc25139bf142da9607
+  [AES] Giai ma khoi: vao = b518c2bf535d807d0b8c6013972e7881
+      c ^ k10      : 650c3b179ab3a5f4eab36cdb214d7427
+    Vong 1 (nguoc)
+      InvShiftRows : 654d6cf49a0c74dbeab33b2721b3a517
+      InvSubBytes  : bc65b8ba3781ca9fbb4b493d7b4b2987
+      Sau AddKey   : 1012de492e7b16be939a607c2c1729e9
+      InvMixColumns: 50b7afdd30cce9e8dd7d04b12cdcc4cf
+    Vong 2 (nguoc)
+      InvShiftRows : 50dc04e830b7c4b1ddccafcf2c7de9dd
+      InvSubBytes  : 6c9330c808208856c9271b5f4213ebc9
+      Sau AddKey   : 864143e9bdad3284f80cee3f3d9ec2e6
+      InvMixColumns: 02fb1d8976cdaeb345091970620e8863
+    Vong 3 (nguoc)
+      InvShiftRows : 020e19b376fb887045cd1d636209ae89
+      InvSubBytes  : 6ad78e4b0f6397d06880de00ab40bef2
+      Sau AddKey   : 24837945503c5e23ec2691b2e5e662bd
+      InvMixColumns: 3176419d291d05206cd5d888afe48b1c
+    Vong 4 (nguoc)
+      InvShiftRows : 31e4d82029768b886c1d411cafd5059d
+      InvSubBytes  : 2eae2d544c0fce97b8def8c41bb53675
+      Sau AddKey   : 43268e2e5d04f06a63277e85d1b5a588
+      InvMixColumns: 27fa7b63ecd5dc26af1bd7dce55603f9
+    Vong 5 (nguoc)
+      InvShiftRows : 2756d726ecfa03dcafd57bf9e51bdc63
+      InvSubBytes  : 3db90d238314d5931bb503692a449300
+      Sau AddKey   : e968cbdbff974814d147bbd53bbd86bc
+      InvMixColumns: 0dba16304a87956c2ca3addac5e41b86
+    Vong 6 (nguoc)
+      InvShiftRows : 0de4ad6c4aba1bda2c871686c5a39530
+      InvSubBytes  : f3ae18b85cc0447a42eaffdc0771ad08
+      Sau AddKey   : 1ceabdf9f4921f05f49bdae7dc7a0008
+      InvMixColumns: 0c5dd23108481b276606ecde7ff4e4c1
+    Vong 7 (nguoc)
+      InvShiftRows : 0cf4ec27085de4de6648d2c17f061b31
+      InvSubBytes  : 81ba833dbf8dae9cd3d47fdd6ba5442e
+      Sau AddKey   : bc3ac440f89b50a2cdf7019906dfcc15
+      InvMixColumns: 423c3e42dd874c876166f257aafc6036
+    Vong 8 (nguoc)
+      InvShiftRows : 42fcf287dd3c605761873e36aa664c42
+      InvSubBytes  : f65504eac96d90dad8ead12462d35df6
+      Sau AddKey   : 04979118b3fb299981df515e118aab89
+      InvMixColumns: 915b30e004ae7527bf05cd26e4c237a8
+    Vong 9 (nguoc)
+      InvShiftRows : 91c2cd27045b3726bfae30a8e40575e0
+      InvSubBytes  : aca8803d3057b223f4be086fae363fa0
+      Sau AddKey   : 0c527e2ab8039e92d71d3156845a49a5
+      InvMixColumns: 39ab5fc7352866cc5fc0f8ca83142a8f
+    Vong 10 (nguoc)
+      InvShiftRows : 3914f8cc35ab2aca5f285f8f83c066c7
+      InvSubBytes  : 5b9be127d90e951084ee8473411fd331
+      Sau AddKey   : 70e5f431f1a047b62f1991fb48d09c0d
+  [AES] ra = 70e5f431f1a047b62f1991fb48d09c0d
+  D(C_i)        = 70e5f431f1a047b62f1991fb48d09c0d
+  P_i           = 5320323032360a0a0a0a0a0a0a0a0a0a
+
+Ban ro sau giai ma = "Mat ma DES va AES 2026"
+  CBC: giai ma ra dung chuoi ban dau             -> KHOP
+
+######## AES-128 - CHE DO CTR ########
+Bo dem khoi dau = f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff
+--- Ma hoa ---
+[CTR ma hoa] Khoi 1
+  bo dem        = f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff
+  [AES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff
+      p ^ k0       : db8fe7e5dc5b2451530eef73f532b1c3
+    Vong 1
+      Sau SubBytes : b97394d9863936d1edabdf8fe623c82e
+      Sau ShiftRows: b939df2e86abc8d9ed2394d1e673368f
+      Sau MixColumns: d39f576ae051d65be1dd9522fbd57371
+      Khoa vong    : a0fafe1788542cb123a339392a6c7605
+      Het vong     : 7365a97d6805faeac27eac1bd1b90574
+    Vong 2
+      Sau SubBytes : 8f4dd3ff456b2d8725f391af3e566b92
+      Sau ShiftRows: 8f6b919245f36bff2556d3873e4d2daf
+      Sau MixColumns: bb63704f10fa7ab2e4605cff297cc367
+      Khoa vong    : f2c295f27a96b9435935807a7359f67f
+      Het vong     : 49a1e5bd6a6cc3f1bd55dc855a253518
+    Vong 3
+      Sau SubBytes : 3b32d97a02502ea17afc8697be3f96ad
+      Sau ShiftRows: 3b5086ad02fc967a7a3fd9a1be322e97
+      Sau MixColumns: ada790daf73a4798cdd51431883f72f0
+      Khoa vong    : 3d80477d4716fe3e1e237e446d7a883b
+      Het vong     : 9027d7a7b02cb9a6d3f66a75e545facb
+    Vong 4
+      Sau SubBytes : 60cc0e5ce77156246642029dd96e2d1f
+      Sau ShiftRows: 6071021fe7422d5c666e0e24d9cc569d
+      Sau MixColumns: 4e9b34ed62481be5548c78822d3d05cb
+      Khoa vong    : ef44a541a8525b7fb671253bdb0bad00
+      Het vong     : a1df91acca1a409ae2fd5db9f636a8cb
+    Vong 5
+      Sau SubBytes : 329e819174a209b898544c564205c21f
+      Sau ShiftRows: 32a24c1f7454c291980581b8429e0956
+      Sau MixColumns: caa62986471017331db2575c622834fd
+      Khoa vong    : d4d1c6f87c839d87caf2b8bc11f915bc
+      Het vong     : 1e77ef7e3b938ab4d740efe073d12141
+    Vong 6
+      Sau SubBytes : 72f5dff3e2dc7e8d0e09dfe18f3efd83
+      Sau ShiftRows: 72dcdf83e209fdf30e3edf8d8ff57ee1
+      Sau MixColumns: c7289588ca1f04340c8519f29e1dbed8
+      Khoa vong    : 6d88a37a110b3efddbf98641ca0093fd
+      Het vong     : aaa036f2db143ac9d77c9fb3541d2d25
+    Vong 7
+      Sau SubBytes : ace00589b9fa80dd0e10db6d20a4d83f
+      Sau ShiftRows: acfadb3fb910d8890ea405dd20e0806d
+      Sau MixColumns: b20abab008638211338fdc12960d6cda
+      Khoa vong    : 4e54f70e5f5fc9f384a64fb24ea6dc4f
+      Het vong     : fc5e4dbe573c4be2b72993a0d8abb095
+    Vong 8
+      Sau SubBytes : b058e3ae5bebb398a9a5dce06162e72a
+      Sau ShiftRows: b0ebdc2a5ba5e7aea962e3986158b3e0
+      Sau MixColumns: ab2886a80b96c2e894cba54a79ff7f93
+      Khoa vong    : ead27321b58dbad2312bf5607f8d292f
+      Het vong     : 41faf589be1b783aa5e0502a067256bc
+    Vong 9
+      Sau SubBytes : 832de6a7aeafbc8006e153e56f40b165
+      Sau ShiftRows: 83af5365aee1b1a70640e6806f2dbce5
+      Sau MixColumns: c15625a86918c4ecaa370ab7f00f15f1
+      Khoa vong    : ac7766f319fadc2128d12941575c006e
+      Het vong     : 6d21435b70e218cd82e623f6a753159f
+    Vong 10
+      Sau SubBytes : 3cfd1a395198adbd138e26425ced59db
+      Sau ShiftRows: 3c9826db518e593913ed1abd5cfdad42
+      Khoa vong    : d014f9a8c9ee2589e13f0cc8b6630ca6
+      Het vong     : ec8cdf7398607cb0f2d21675ea9ea1e4
+  [AES] ra = ec8cdf7398607cb0f2d21675ea9ea1e4
+  luong khoa    = ec8cdf7398607cb0f2d21675ea9ea1e4
+  vao           = 4d6174206d6120444553207661204145
+  ra            = a1edab53f5015cf4b78136038bbee0a1
+
+[CTR ma hoa] Khoi 2
+  bo dem        = f0f1f2f3f4f5f6f7f8f9fafbfcfdff00
+  [AES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f7f8f9fafbfcfdff00
+      p ^ k0       : db8fe7e5dc5b2451530eef73f532b03c
+    Vong 1
+      Sau SubBytes : b97394d9863936d1edabdf8fe623e7eb
+      Sau ShiftRows: b939dfeb86abe7d9ed2394d1e673368f
+      Sau MixColumns: 165a03fbcf208874e1dd9522fbd57371
+      Khoa vong    : a0fafe1788542cb123a339392a6c7605
+      Het vong     : b6a0fdec4774a4c5c27eac1bd1b90574
+    Vong 2
+      Sau SubBytes : 4ee054cea09249a625f391af3e566b92
+      Sau ShiftRows: 4e929192a0f36bce255654a63ee049af
+      Sau MixColumns: 324b48eef02ecce442d32a3aa191a6ae
+      Khoa vong    : f2c295f27a96b9435935807a7359f67f
+      Het vong     : c089dd1c8ab875a71be6aa40d2c850d1
+    Vong 3
+      Sau SubBytes : baa7c19c7e6c9d5caf8eac09b5e8533e
+      Sau ShiftRows: ba6cac3e7e8e539cafe8c15cb5a79d09
+      Sau MixColumns: 49b3d769ba10e97cfb603a7b175528ec
+      Khoa vong    : 3d80477d4716fe3e1e237e446d7a883b
+      Het vong     : 74339014fd061742e543443f7a2fa0d7
+    Vong 4
+      Sau SubBytes : 92c360fa546ff02cd91a1b75da15e00e
+      Sau ShiftRows: 926f1b0e541ae0fad915602cdac3f075
+      Sau MixColumns: 9b6fd9c59ca180e9da7f785d74397dac
+      Khoa vong    : ef44a541a8525b7fb671253bdb0bad00
+      Het vong     : 742b7c8434f3db966c0e5d66af32d0ac
+    Vong 5
+      Sau SubBytes : 92f1105f180db99050ab4c3379237091
+      Sau ShiftRows: 920d4c9118ab705f5023109079f1b933
+      Sau MixColumns: f5cdafd5f99ab24d45b6f8f87063b4a5
+      Khoa vong    : d4d1c6f87c839d87caf2b8bc11f915bc
+      Het vong     : 211c692d85192fca8f444044619aa119
+    Vong 6
+      Sau SubBytes : fd9cf9d897d41574731b091befb832d4
+      Sau ShiftRows: fdd409d4971b32d873b8f974ef9c151b
+      Sau MixColumns: 5b815c72f22f9b20b87cbe3c74e87495
+      Khoa vong    : 6d88a37a110b3efddbf98641ca0093fd
+      Het vong     : 3609ff08e324a5dd6385387dbee8e768
+    Vong 7
+      Sau SubBytes : 05011630113606c1fb9707ffae9b9445
+      Sau ShiftRows: 0536074511979430fb9b16c1ae0106ff
+      Sau MixColumns: 1225f2b424b3e5508c2d1402bd59b90b
+      Khoa vong    : 4e54f70e5f5fc9f384a64fb24ea6dc4f
+      Het vong     : 5c7105ba7bec2ca3088b5bb0f3ff6544
+    Vong 8
+      Sau SubBytes : 4aa36bf421ce710a303d39e70d164d1b
+      Sau ShiftRows: 4ace391b213d4df430166b0a0da371e7
+      Sau MixColumns: ff9ddb1fbc7881e03babee3972247e10
+      Khoa vong    : ead27321b58dbad2312bf5607f8d292f
+      Het vong     : 154fa83e09f53b320a801b590da9573f
+    Vong 9
+      Sau SubBytes : 5984c2b201e6e22367cdafcbd7d35b75
+      Sau ShiftRows: 59e6af7501cd5bb267d3c223d784e2cb
+      Sau MixColumns: 59116548a7dfb7ea41a44efe0b32ca89
+      Khoa vong    : ac7766f319fadc2128d12941575c006e
+      Het vong     : f56603bbbe256bcb697567bf5c6ecae7
+    Vong 10
+      Sau SubBytes : e6337beaae3f7f1ff99d85084a9f7494
+      Sau ShiftRows: e63f8594ae9d74eaf99f7b1f4a337f08
+      Khoa vong    : d014f9a8c9ee2589e13f0cc8b6630ca6
+      Het vong     : 362b7c3c6773516318a077d7fc5073ae
+  [AES] ra = 362b7c3c6773516318a077d7fc5073ae
+  luong khoa    = 362b7c3c6773516318a077d7fc5073ae
+  vao           = 532032303236
+  ra            = 650b4e0c5545
+
+Ban ma CTR (22 byte) = a1edab53f5015cf4b78136038bbee0a1650b4e0c5545
+--- Giai ma ---
+[CTR giai ma] Khoi 1
+  bo dem        = f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff
+  [AES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff
+      p ^ k0       : db8fe7e5dc5b2451530eef73f532b1c3
+    Vong 1
+      Sau SubBytes : b97394d9863936d1edabdf8fe623c82e
+      Sau ShiftRows: b939df2e86abc8d9ed2394d1e673368f
+      Sau MixColumns: d39f576ae051d65be1dd9522fbd57371
+      Khoa vong    : a0fafe1788542cb123a339392a6c7605
+      Het vong     : 7365a97d6805faeac27eac1bd1b90574
+    Vong 2
+      Sau SubBytes : 8f4dd3ff456b2d8725f391af3e566b92
+      Sau ShiftRows: 8f6b919245f36bff2556d3873e4d2daf
+      Sau MixColumns: bb63704f10fa7ab2e4605cff297cc367
+      Khoa vong    : f2c295f27a96b9435935807a7359f67f
+      Het vong     : 49a1e5bd6a6cc3f1bd55dc855a253518
+    Vong 3
+      Sau SubBytes : 3b32d97a02502ea17afc8697be3f96ad
+      Sau ShiftRows: 3b5086ad02fc967a7a3fd9a1be322e97
+      Sau MixColumns: ada790daf73a4798cdd51431883f72f0
+      Khoa vong    : 3d80477d4716fe3e1e237e446d7a883b
+      Het vong     : 9027d7a7b02cb9a6d3f66a75e545facb
+    Vong 4
+      Sau SubBytes : 60cc0e5ce77156246642029dd96e2d1f
+      Sau ShiftRows: 6071021fe7422d5c666e0e24d9cc569d
+      Sau MixColumns: 4e9b34ed62481be5548c78822d3d05cb
+      Khoa vong    : ef44a541a8525b7fb671253bdb0bad00
+      Het vong     : a1df91acca1a409ae2fd5db9f636a8cb
+    Vong 5
+      Sau SubBytes : 329e819174a209b898544c564205c21f
+      Sau ShiftRows: 32a24c1f7454c291980581b8429e0956
+      Sau MixColumns: caa62986471017331db2575c622834fd
+      Khoa vong    : d4d1c6f87c839d87caf2b8bc11f915bc
+      Het vong     : 1e77ef7e3b938ab4d740efe073d12141
+    Vong 6
+      Sau SubBytes : 72f5dff3e2dc7e8d0e09dfe18f3efd83
+      Sau ShiftRows: 72dcdf83e209fdf30e3edf8d8ff57ee1
+      Sau MixColumns: c7289588ca1f04340c8519f29e1dbed8
+      Khoa vong    : 6d88a37a110b3efddbf98641ca0093fd
+      Het vong     : aaa036f2db143ac9d77c9fb3541d2d25
+    Vong 7
+      Sau SubBytes : ace00589b9fa80dd0e10db6d20a4d83f
+      Sau ShiftRows: acfadb3fb910d8890ea405dd20e0806d
+      Sau MixColumns: b20abab008638211338fdc12960d6cda
+      Khoa vong    : 4e54f70e5f5fc9f384a64fb24ea6dc4f
+      Het vong     : fc5e4dbe573c4be2b72993a0d8abb095
+    Vong 8
+      Sau SubBytes : b058e3ae5bebb398a9a5dce06162e72a
+      Sau ShiftRows: b0ebdc2a5ba5e7aea962e3986158b3e0
+      Sau MixColumns: ab2886a80b96c2e894cba54a79ff7f93
+      Khoa vong    : ead27321b58dbad2312bf5607f8d292f
+      Het vong     : 41faf589be1b783aa5e0502a067256bc
+    Vong 9
+      Sau SubBytes : 832de6a7aeafbc8006e153e56f40b165
+      Sau ShiftRows: 83af5365aee1b1a70640e6806f2dbce5
+      Sau MixColumns: c15625a86918c4ecaa370ab7f00f15f1
+      Khoa vong    : ac7766f319fadc2128d12941575c006e
+      Het vong     : 6d21435b70e218cd82e623f6a753159f
+    Vong 10
+      Sau SubBytes : 3cfd1a395198adbd138e26425ced59db
+      Sau ShiftRows: 3c9826db518e593913ed1abd5cfdad42
+      Khoa vong    : d014f9a8c9ee2589e13f0cc8b6630ca6
+      Het vong     : ec8cdf7398607cb0f2d21675ea9ea1e4
+  [AES] ra = ec8cdf7398607cb0f2d21675ea9ea1e4
+  luong khoa    = ec8cdf7398607cb0f2d21675ea9ea1e4
+  vao           = a1edab53f5015cf4b78136038bbee0a1
+  ra            = 4d6174206d6120444553207661204145
+
+[CTR giai ma] Khoi 2
+  bo dem        = f0f1f2f3f4f5f6f7f8f9fafbfcfdff00
+  [AES] Ma hoa khoi: vao = f0f1f2f3f4f5f6f7f8f9fafbfcfdff00
+      p ^ k0       : db8fe7e5dc5b2451530eef73f532b03c
+    Vong 1
+      Sau SubBytes : b97394d9863936d1edabdf8fe623e7eb
+      Sau ShiftRows: b939dfeb86abe7d9ed2394d1e673368f
+      Sau MixColumns: 165a03fbcf208874e1dd9522fbd57371
+      Khoa vong    : a0fafe1788542cb123a339392a6c7605
+      Het vong     : b6a0fdec4774a4c5c27eac1bd1b90574
+    Vong 2
+      Sau SubBytes : 4ee054cea09249a625f391af3e566b92
+      Sau ShiftRows: 4e929192a0f36bce255654a63ee049af
+      Sau MixColumns: 324b48eef02ecce442d32a3aa191a6ae
+      Khoa vong    : f2c295f27a96b9435935807a7359f67f
+      Het vong     : c089dd1c8ab875a71be6aa40d2c850d1
+    Vong 3
+      Sau SubBytes : baa7c19c7e6c9d5caf8eac09b5e8533e
+      Sau ShiftRows: ba6cac3e7e8e539cafe8c15cb5a79d09
+      Sau MixColumns: 49b3d769ba10e97cfb603a7b175528ec
+      Khoa vong    : 3d80477d4716fe3e1e237e446d7a883b
+      Het vong     : 74339014fd061742e543443f7a2fa0d7
+    Vong 4
+      Sau SubBytes : 92c360fa546ff02cd91a1b75da15e00e
+      Sau ShiftRows: 926f1b0e541ae0fad915602cdac3f075
+      Sau MixColumns: 9b6fd9c59ca180e9da7f785d74397dac
+      Khoa vong    : ef44a541a8525b7fb671253bdb0bad00
+      Het vong     : 742b7c8434f3db966c0e5d66af32d0ac
+    Vong 5
+      Sau SubBytes : 92f1105f180db99050ab4c3379237091
+      Sau ShiftRows: 920d4c9118ab705f5023109079f1b933
+      Sau MixColumns: f5cdafd5f99ab24d45b6f8f87063b4a5
+      Khoa vong    : d4d1c6f87c839d87caf2b8bc11f915bc
+      Het vong     : 211c692d85192fca8f444044619aa119
+    Vong 6
+      Sau SubBytes : fd9cf9d897d41574731b091befb832d4
+      Sau ShiftRows: fdd409d4971b32d873b8f974ef9c151b
+      Sau MixColumns: 5b815c72f22f9b20b87cbe3c74e87495
+      Khoa vong    : 6d88a37a110b3efddbf98641ca0093fd
+      Het vong     : 3609ff08e324a5dd6385387dbee8e768
+    Vong 7
+      Sau SubBytes : 05011630113606c1fb9707ffae9b9445
+      Sau ShiftRows: 0536074511979430fb9b16c1ae0106ff
+      Sau MixColumns: 1225f2b424b3e5508c2d1402bd59b90b
+      Khoa vong    : 4e54f70e5f5fc9f384a64fb24ea6dc4f
+      Het vong     : 5c7105ba7bec2ca3088b5bb0f3ff6544
+    Vong 8
+      Sau SubBytes : 4aa36bf421ce710a303d39e70d164d1b
+      Sau ShiftRows: 4ace391b213d4df430166b0a0da371e7
+      Sau MixColumns: ff9ddb1fbc7881e03babee3972247e10
+      Khoa vong    : ead27321b58dbad2312bf5607f8d292f
+      Het vong     : 154fa83e09f53b320a801b590da9573f
+    Vong 9
+      Sau SubBytes : 5984c2b201e6e22367cdafcbd7d35b75
+      Sau ShiftRows: 59e6af7501cd5bb267d3c223d784e2cb
+      Sau MixColumns: 59116548a7dfb7ea41a44efe0b32ca89
+      Khoa vong    : ac7766f319fadc2128d12941575c006e
+      Het vong     : f56603bbbe256bcb697567bf5c6ecae7
+    Vong 10
+      Sau SubBytes : e6337beaae3f7f1ff99d85084a9f7494
+      Sau ShiftRows: e63f8594ae9d74eaf99f7b1f4a337f08
+      Khoa vong    : d014f9a8c9ee2589e13f0cc8b6630ca6
+      Het vong     : 362b7c3c6773516318a077d7fc5073ae
+  [AES] ra = 362b7c3c6773516318a077d7fc5073ae
+  luong khoa    = 362b7c3c6773516318a077d7fc5073ae
+  vao           = 650b4e0c5545
+  ra            = 532032303236
+
+Ban ro sau giai ma = "Mat ma DES va AES 2026"
+  CTR: giai ma ra dung chuoi ban dau             -> KHOP
+
+===== TONG KET: 0 loi =====
